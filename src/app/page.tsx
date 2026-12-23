@@ -1,65 +1,376 @@
 import Image from "next/image";
+import Link from "next/link";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Gem,
+  HandHeart,
+  Leaf,
+  RotateCcw,
+  ShieldCheck,
+  Sparkles,
+  Truck,
+} from "lucide-react";
 
-export default function Home() {
+import { ProductCard } from "@/components/product-card";
+import { NewsletterForm } from "@/components/site/newsletter-form";
+import { categories, formatPrice, imageUrl, products } from "@/lib/products";
+
+const featured = products.filter((product) => product.featured).slice(0, 4);
+const heroProduct = products.find((product) => product.slug === "solitaire-halo-ring")!;
+
+const assurances = [
+  {
+    icon: Truck,
+    title: "Complimentary shipping",
+    text: "On all orders over $150",
+  },
+  {
+    icon: RotateCcw,
+    title: "30-day returns",
+    text: "Wear it, live in it, be sure",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Lifetime care",
+    text: "Cleaning, repairs and resetting",
+  },
+  {
+    icon: Leaf,
+    title: "Recycled 18k gold",
+    text: "Traceable, responsibly sourced",
+  },
+];
+
+const promises = [
+  {
+    number: "01",
+    icon: Gem,
+    title: "Materials worth keeping",
+    text: "Recycled 18k gold, lab-grown diamonds and freshwater pearls chosen for lustre, not marketing.",
+  },
+  {
+    number: "02",
+    icon: HandHeart,
+    title: "Made by hand, slowly",
+    text: "Every setting is finished at the bench in our Paris atelier. Small batches, no shortcuts.",
+  },
+  {
+    number: "03",
+    icon: Sparkles,
+    title: "Care that continues",
+    text: "Free lifetime cleaning and repairs, plus resetting when you want a piece to feel new again.",
+  },
+];
+
+export default function HomePage() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <section className="relative overflow-hidden border-b border-border bg-gradient-to-b from-sand/70 via-background to-background">
+        <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-4 pb-14 pt-12 sm:px-6 lg:min-h-[640px] lg:grid-cols-[1.02fr_1fr] lg:gap-16 lg:px-8 lg:py-20">
+          <div className="animate-rise max-w-xl">
+            <div className="flex items-center gap-3">
+              <span className="h-px w-10 bg-gold" />
+              <p className="eyebrow">Fine jewellery · Paris atelier</p>
+            </div>
+            <h1 className="mt-6 font-display text-[2.7rem] font-light leading-[0.98] tracking-tight text-foreground sm:text-6xl lg:text-[4.4rem]">
+              Jewellery that
+              <span className="italic text-gold"> outlives</span> the moment.
+            </h1>
+            <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground sm:text-[1.05rem]">
+              Sculptural gold, hand-set stones and pearls chosen one by one.
+              Made to be worn every day, then passed on.
+            </p>
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <Link
+                href="/shop"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-sm bg-primary px-7 text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-primary-foreground transition-colors hover:bg-ink"
+              >
+                Shop the collection
+                <ArrowRight className="size-4" />
+              </Link>
+              <Link
+                href="/about"
+                className="inline-flex h-12 items-center justify-center gap-2 rounded-sm border border-border bg-transparent px-7 text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-foreground transition-colors hover:border-gold hover:text-gold"
+              >
+                Our story
+              </Link>
+            </div>
+
+            <ul className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.68rem] uppercase tracking-[0.16em] text-muted-foreground">
+              <li className="flex items-center gap-2">
+                <span className="size-1 rounded-full bg-gold" />
+                Recycled 18k gold
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="size-1 rounded-full bg-gold" />
+                Hand-finished
+              </li>
+              <li className="flex items-center gap-2">
+                <span className="size-1 rounded-full bg-gold" />
+                Lifetime care
+              </li>
+            </ul>
+          </div>
+
+          <div className="relative animate-rise [animation-delay:120ms]">
+            <div className="relative overflow-hidden rounded-md bg-sand">
+              <div className="relative aspect-[4/5] sm:aspect-square lg:aspect-[4/5]">
+                <Image
+                  src={imageUrl("1599643478518-a784e5dc4c8f", 1400)}
+                  alt="A hand-set diamond ring resting on warm linen"
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 100vw, 48vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+            </div>
+
+            <div className="absolute -bottom-5 left-4 right-4 flex items-center justify-between gap-4 rounded-md border border-border/70 bg-background/95 p-4 shadow-[0_24px_60px_-38px_rgba(40,30,20,0.7)] backdrop-blur sm:left-6 sm:right-auto sm:max-w-[19rem]">
+              <div>
+                <p className="text-[0.6rem] uppercase tracking-[0.2em] text-muted-foreground">
+                  The signature
+                </p>
+                <p className="mt-1 font-display text-lg leading-tight">
+                  {heroProduct.name}
+                </p>
+                <p className="text-xs text-muted-foreground">
+                  From {formatPrice(heroProduct.price)}
+                </p>
+              </div>
+              <Link
+                href={`/product/${heroProduct.slug}`}
+                aria-label={`View ${heroProduct.name}`}
+                className="flex size-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:border-gold hover:bg-gold hover:text-white"
+              >
+                <ArrowUpRight className="size-4" />
+              </Link>
+            </div>
+
+            <p className="mt-9 hidden justify-end pr-1 text-[0.6rem] uppercase tracking-[0.28em] text-muted-foreground sm:flex">
+              Atelier no. 01 — Paris
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section aria-label="Our services" className="border-b border-border">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-2 gap-x-6 gap-y-8 px-4 py-8 sm:px-6 sm:py-10 lg:grid-cols-4 lg:px-8">
+          {assurances.map((item) => (
+            <div key={item.title} className="flex items-start gap-3">
+              <item.icon className="mt-0.5 size-5 shrink-0 text-gold" strokeWidth={1.4} />
+              <div>
+                <p className="text-sm font-medium leading-tight text-foreground">
+                  {item.title}
+                </p>
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                  {item.text}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div className="max-w-lg">
+            <p className="eyebrow">Shop by category</p>
+            <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
+              Find your everyday piece
+            </h2>
+          </div>
+          <Link
+            href="/shop"
+            className="luxury-link inline-flex items-center gap-2 self-start text-xs font-medium uppercase tracking-[0.18em] text-foreground sm:self-auto"
+          >
+            View everything
+            <ArrowRight className="size-4 text-gold" />
+          </Link>
+        </div>
+
+        <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
+          {categories.map((category) => (
+            <Link
+              key={category.id}
+              href={`/shop?category=${category.id}`}
+              className="group relative block overflow-hidden rounded-md bg-sand"
+            >
+              <div className="relative aspect-[3/4]">
+                <Image
+                  src={category.image}
+                  alt={`${category.name} collection`}
+                  fill
+                  sizes="(max-width: 640px) 50vw, 25vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
+              </div>
+              <div className="absolute inset-x-0 bottom-0 p-4 sm:p-5">
+                <h3 className="font-display text-2xl font-light text-white">
+                  {category.name}
+                </h3>
+                <p className="mt-1 hidden text-xs leading-relaxed text-white/75 sm:block">
+                  {category.description}
+                </p>
+                <span className="mt-3 inline-flex items-center gap-1.5 text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-white">
+                  Explore
+                  <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-1" />
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-y border-border bg-sand/40">
+        <div className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+            <div className="max-w-lg">
+              <p className="eyebrow">The most loved</p>
+              <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
+                Pieces that come back
+              </h2>
+            </div>
+            <Link
+              href="/shop"
+              className="luxury-link inline-flex items-center gap-2 self-start text-xs font-medium uppercase tracking-[0.18em] text-foreground sm:self-auto"
+            >
+              Shop all pieces
+              <ArrowRight className="size-4 text-gold" />
+            </Link>
+          </div>
+
+          <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
+            {featured.map((product) => (
+              <ProductCard key={product.slug} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+          <div className="relative">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]">
+              <Image
+                src={imageUrl("1515562141207-7a88fb7ce338", 1200)}
+                alt="Gold jewellery being finished at the atelier bench"
+                fill
+                sizes="(max-width: 1024px) 100vw, 48vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="absolute -bottom-6 -right-2 hidden w-44 rounded-md border border-border bg-background p-5 text-center shadow-[0_24px_60px_-40px_rgba(40,30,20,0.7)] sm:block lg:-right-6 lg:w-52">
+              <p className="font-display text-4xl font-light text-gold">18k</p>
+              <p className="mt-1 text-[0.62rem] uppercase tracking-[0.18em] text-muted-foreground">
+                Recycled gold, never mined new
+              </p>
+            </div>
+          </div>
+
+          <div className="max-w-xl">
+            <p className="eyebrow">Inside the atelier</p>
+            <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
+              Made slowly, by hand, in Paris
+            </h2>
+            <p className="mt-5 text-[0.95rem] leading-relaxed text-muted-foreground">
+              Aurélie began with a simple frustration: fine jewellery had become
+              something to keep in a box. We make pieces you can wear to the
+              market, to dinner and every ordinary day in between.
+            </p>
+
+            <dl className="mt-8 border-t border-border">
+              {promises.map((promise) => (
+                <div
+                  key={promise.number}
+                  className="flex gap-4 border-b border-border py-5"
+                >
+                  <span className="font-display text-sm text-gold">
+                    {promise.number}
+                  </span>
+                  <div>
+                    <dt className="flex items-center gap-2 text-sm font-medium text-foreground">
+                      <promise.icon className="size-4 text-gold" strokeWidth={1.5} />
+                      {promise.title}
+                    </dt>
+                    <dd className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+                      {promise.text}
+                    </dd>
+                  </div>
+                </div>
+              ))}
+            </dl>
+
+            <Link
+              href="/about"
+              className="mt-8 inline-flex h-11 items-center gap-2 border-b border-foreground pb-1 text-xs font-semibold uppercase tracking-[0.2em] text-foreground transition-colors hover:border-gold hover:text-gold"
+            >
+              Read our story
+              <ArrowRight className="size-4" />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden">
+        <div className="relative h-[420px] sm:h-[460px]">
+          <Image
+            src={imageUrl("1619119069152-a2b331eb392a", 1800)}
+            alt="A gold bracelet styled on a warm neutral backdrop"
+            fill
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/55 to-ink/20" />
+          <div className="absolute inset-0">
+            <div className="mx-auto flex h-full w-full max-w-7xl items-center px-4 sm:px-6 lg:px-8">
+              <div className="max-w-md text-background">
+                <p className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-gold-soft">
+                  The evening edit
+                </p>
+                <h2 className="mt-4 font-display text-4xl font-light leading-[1.05] sm:text-5xl">
+                  A little gold goes a long way.
+                </h2>
+                <p className="mt-4 text-sm leading-relaxed text-background/80">
+                  Fine lines, quiet shine and pieces that work from morning
+                  coffee to the last glass of the night.
+                </p>
+                <Link
+                  href="/shop"
+                  className="mt-7 inline-flex h-12 items-center gap-2 rounded-sm bg-background px-7 text-[0.72rem] font-semibold uppercase tracking-[0.2em] text-ink transition-colors hover:bg-gold hover:text-white"
+                >
+                  Discover the edit
+                  <ArrowRight className="size-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-ink text-background">
+        <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8 lg:py-24">
+          <div>
+            <p className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-gold-soft">
+              The Aurélie letter
+            </p>
+            <h2 className="mt-4 font-display text-4xl font-light leading-tight sm:text-5xl">
+              First look, before anyone else.
+            </h2>
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-background/70">
+              New pieces, atelier notes and the occasional private preview.
+              One letter a month, no noise.
+            </p>
+          </div>
+          <div className="lg:justify-self-end">
+            <NewsletterForm tone="dark" />
+          </div>
+        </div>
+      </section>
+    </>
   );
 }
