@@ -17,7 +17,7 @@ import { NewsletterForm } from "@/components/site/newsletter-form";
 import {
   categories,
   formatPrice,
-  imageUrl,
+  jewelleryImage,
   products,
   shippingThreshold,
 } from "@/lib/products";
@@ -124,8 +124,8 @@ export default function HomePage() {
             <div className="relative overflow-hidden rounded-md bg-sand">
               <div className="relative aspect-[4/5] sm:aspect-square lg:aspect-[4/5]">
                 <Image
-                  src={imageUrl("1599643478518-a784e5dc4c8f", 1400)}
-                  alt="A hand-set diamond ring resting on warm linen"
+                  src={jewelleryImage("bridePortrait")}
+                  alt="An Indian bride wearing traditional gold and kundan bridal jewellery"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 48vw"
@@ -263,8 +263,8 @@ export default function HomePage() {
           <div className="relative">
             <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]">
               <Image
-                src={imageUrl("1515562141207-7a88fb7ce338", 1200)}
-                alt="Gold jewellery being finished at the atelier bench"
+                src={jewelleryImage("meenakari")}
+                alt="Hand-painted meenakari enamel work at the Jaipur atelier"
                 fill
                 sizes="(max-width: 1024px) 100vw, 48vw"
                 className="object-cover"
@@ -325,8 +325,8 @@ export default function HomePage() {
       <section className="relative overflow-hidden">
         <div className="relative h-[420px] sm:h-[460px]">
           <Image
-            src={imageUrl("1619119069152-a2b331eb392a", 1800)}
-            alt="A gold bracelet styled on a warm neutral backdrop"
+            src={jewelleryImage("bridalGold")}
+            alt="Traditional Indian bridal gold jewellery arranged for a wedding"
             fill
             sizes="100vw"
             className="object-cover"

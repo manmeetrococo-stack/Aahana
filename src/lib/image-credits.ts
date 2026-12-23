@@ -1,0 +1,171 @@
+export type ImageCredit = {
+  title: string;
+  author: string;
+  license: string;
+  licenseUrl: string;
+  sourceUrl: string;
+};
+
+export const imageCredits: ImageCredit[] = [
+  {
+    title: "Ring MET LC-91 1 1163.jpg",
+    author: "The Metropolitan Museum of Art",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ring_MET_LC-91_1_1163.jpg",
+  },
+  {
+    title: "Ring, Mughal India, 18th century.jpg",
+    author: "The Metropolitan Museum of Art",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ring%2C_Mughal_India%2C_18th_century.jpg",
+  },
+  {
+    title: "Burmese ruby gemstone, within a 22k gold ring, in West Bengal, India, photographed by Yogabrata Chakraborty, on May 6, 2023.jpg",
+    author: "Billjones94",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Burmese_ruby_gemstone%2C_within_a_22k_gold_ring%2C_in_West_Bengal%2C_India%2C_photographed_by_Yogabrata_Chakraborty%2C_on_May_6%2C_2023.jpg",
+  },
+  {
+    title: "British Museum The Islamic world Necklace Kundan India 21022019 7703.jpg",
+    author: "Vassil",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+  },
+  {
+    title: "Hansli (necklace), India, possibly Bikaner, Rajasthan, Mughal period, 18th century, gold, diamonds, pearls, enamel - Royal Ontario Museum - DSC04553.JPG",
+    author: "Daderot",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Hansli_%28necklace%29%2C_India%2C_possibly_Bikaner%2C_Rajasthan%2C_Mughal_period%2C_18th_century%2C_gold%2C_diamonds%2C_pearls%2C_enamel_-_Royal_Ontario_Museum_-_DSC04553.JPG",
+  },
+  {
+    title: "Indian traditional necklace.jpg",
+    author: "The Color Branch",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_traditional_necklace.jpg",
+  },
+  {
+    title: "Diamon Mangalsutra.webp",
+    author: "Hazel Livingstone",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Diamon_Mangalsutra.webp",
+  },
+  {
+    title: "Indian Mangalsutra.jpg",
+    author: "Sankoswal",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_Mangalsutra.jpg",
+  },
+  {
+    title: "Golden jhumka earrings.jpg",
+    author: "Unknown author",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Golden_jhumka_earrings.jpg",
+  },
+  {
+    title: "Chandbali earrings.jpg",
+    author: "Kalaiyarasiselvam",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Chandbali_earrings.jpg",
+  },
+  {
+    title: "Kemp chandbali earrings.jpg",
+    author: "Lumibella Fashion",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Kemp_chandbali_earrings.jpg",
+  },
+  {
+    title: "Indian earrings by Vibhabamba.jpg",
+    author: "Vibhabamba",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Indian_earrings_by_Vibhabamba.jpg",
+  },
+  {
+    title: "916 Bangles.jpg",
+    author: "Sri Veerabadra Jewellers",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:916_Bangles.jpg",
+  },
+  {
+    title: "Gold Kada with sapphires, Madras, 19th century CE, V&A Museum, London.jpg",
+    author: "SpeakingArch",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Gold_Kada_with_sapphires%2C_Madras%2C_19th_century_CE%2C_V%26A_Museum%2C_London.jpg",
+  },
+  {
+    title: "Bracelet MET LC-15 95 23.jpg",
+    author: "The Metropolitan Museum of Art",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bracelet_MET_LC-15_95_23.jpg",
+  },
+  {
+    title: "Bracelet MET LC-15 95 27.jpg",
+    author: "The Metropolitan Museum of Art",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bracelet_MET_LC-15_95_27.jpg",
+  },
+  {
+    title: "莫臥兒王朝 鑲金鑲寶玉臂釧-Bracelet MET DP108025.jpg",
+    author: "The Metropolitan Museum of Art",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%8E%AB%E8%87%A5%E5%85%92%E7%8E%8B%E6%9C%9D_%E9%91%B2%E9%87%91%E9%91%B2%E5%AF%B6%E7%8E%89%E8%87%82%E9%87%A7-Bracelet_MET_DP108025.jpg",
+  },
+  {
+    title: "Temple Jewellery Modern Designs.jpg",
+    author: "Ambika8585",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Temple_Jewellery_Modern_Designs.jpg",
+  },
+  {
+    title: "Meenakari.jpg",
+    author: "Vanished2009",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Meenakari.jpg",
+  },
+  {
+    title: "Jewelry designing (edited).jpg",
+    author: "Ankur Tambde (derivative work by Radomianin)",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Jewelry_designing_%28edited%29.jpg",
+  },
+  {
+    title: "Bride with Indian bridal jewellery IMG 3584.jpg",
+    author: "Sumita Roy Dutta",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bride_with_Indian_bridal_jewellery_IMG_3584.jpg",
+  },
+  {
+    title: "Happy bride with Indian bridal jewellery IMG 3589.jpg",
+    author: "Sumita Roy Dutta",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg",
+  },
+  {
+    title: "Bridal gold jewellery in Bangladeshi wedding.jpg",
+    author: "Syed Sajidul Islam",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
+  },
+];

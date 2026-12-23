@@ -9,7 +9,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { imageUrl } from "@/lib/products";
+import { jewelleryImage } from "@/lib/products";
 
 export const metadata: Metadata = {
   title: "Our story",
@@ -71,8 +71,8 @@ export default function AboutPage() {
 
           <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]">
             <Image
-              src={imageUrl("1596944924616-7b38e7cfac36", 1400)}
-              alt="Gold jewellery arranged on a warm linen surface"
+              src={jewelleryImage("brideHappy")}
+              alt="A happy Indian bride wearing traditional kundan bridal jewellery"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -109,8 +109,8 @@ export default function AboutPage() {
             </p>
             <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-md bg-sand">
               <Image
-                src={imageUrl("1603974372039-adc49044b6bd", 1200)}
-                alt="A goldsmith finishing a piece by hand"
+                src={jewelleryImage("jewelryDesigning")}
+                alt="A goldsmith designing and finishing a piece by hand"
                 fill
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className="object-cover"
@@ -167,8 +167,8 @@ export default function AboutPage() {
             </p>
             <div className="relative mt-8 aspect-[4/3] overflow-hidden rounded-md bg-sand">
               <Image
-                src={imageUrl("1598560917505-59a3ad559071", 1000)}
-                alt="A fine gold chain coiled on linen"
+                src={jewelleryImage("necklaceTraditional")}
+                alt="A traditional Indian gold necklace arranged for care"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover"

@@ -23,8 +23,63 @@ export type Product = {
   sizes?: string[];
 };
 
-export function imageUrl(id: string, width = 1200) {
-  return `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${width}&q=80`;
+export const jewelleryImages = {
+  ringDiamond:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Ring_MET_LC-91_1_1163.jpg/1280px-Ring_MET_LC-91_1_1163.jpg",
+  ringMughal:
+    "https://upload.wikimedia.org/wikipedia/commons/1/13/Ring%2C_Mughal_India%2C_18th_century.jpg",
+  ringRuby:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Burmese_ruby_gemstone%2C_within_a_22k_gold_ring%2C_in_West_Bengal%2C_India%2C_photographed_by_Yogabrata_Chakraborty%2C_on_May_6%2C_2023.jpg/1280px-Burmese_ruby_gemstone%2C_within_a_22k_gold_ring%2C_in_West_Bengal%2C_India%2C_photographed_by_Yogabrata_Chakraborty%2C_on_May_6%2C_2023.jpg",
+  necklaceKundan:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg/1280px-British_Museum_The_Islamic_world_Necklace_Kundan_India_21022019_7703.jpg",
+  necklaceHansli:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Hansli_%28necklace%29%2C_India%2C_possibly_Bikaner%2C_Rajasthan%2C_Mughal_period%2C_18th_century%2C_gold%2C_diamonds%2C_pearls%2C_enamel_-_Royal_Ontario_Museum_-_DSC04553.JPG/1280px-Hansli_%28necklace%29%2C_India%2C_possibly_Bikaner%2C_Rajasthan%2C_Mughal_period%2C_18th_century%2C_gold%2C_diamonds%2C_pearls%2C_enamel_-_Royal_Ontario_Museum_-_DSC04553.JPG",
+  necklaceTraditional:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Indian_traditional_necklace.jpg/1280px-Indian_traditional_necklace.jpg",
+  mangalsutraDiamond:
+    "https://upload.wikimedia.org/wikipedia/commons/e/e9/Diamon_Mangalsutra.webp",
+  mangalsutraClassic:
+    "https://upload.wikimedia.org/wikipedia/commons/7/71/Indian_Mangalsutra.jpg",
+  earringsJhumka:
+    "https://upload.wikimedia.org/wikipedia/commons/3/3a/Golden_jhumka_earrings.jpg",
+  earringsChandbali:
+    "https://upload.wikimedia.org/wikipedia/commons/9/92/Chandbali_earrings.jpg",
+  earringsKemp:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kemp_chandbali_earrings.jpg/1280px-Kemp_chandbali_earrings.jpg",
+  earringsIndian:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Indian_earrings_by_Vibhabamba.jpg/1280px-Indian_earrings_by_Vibhabamba.jpg",
+  bangles916:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/916_Bangles.jpg/1280px-916_Bangles.jpg",
+  kadaSapphire:
+    "https://upload.wikimedia.org/wikipedia/commons/7/7e/Gold_Kada_with_sapphires%2C_Madras%2C_19th_century_CE%2C_V%26A_Museum%2C_London.jpg",
+  braceletMet23:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bracelet_MET_LC-15_95_23.jpg/1280px-Bracelet_MET_LC-15_95_23.jpg",
+  braceletMet27:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Bracelet_MET_LC-15_95_27.jpg/1280px-Bracelet_MET_LC-15_95_27.jpg",
+  braceletMughal:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E8%8E%AB%E8%87%A5%E5%85%92%E7%8E%8B%E6%9C%9D_%E9%91%B2%E9%87%91%E9%91%B2%E5%AF%B6%E7%8E%89%E8%87%82%E9%87%A7-Bracelet_MET_DP108025.jpg/1280px-%E8%8E%AB%E8%87%A5%E5%85%92%E7%8E%8B%E6%9C%9D_%E9%91%B2%E9%87%91%E9%91%B2%E5%AF%B6%E7%8E%89%E8%87%82%E9%87%A7-Bracelet_MET_DP108025.jpg",
+  templeJewellery:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Temple_Jewellery_Modern_Designs.jpg/1280px-Temple_Jewellery_Modern_Designs.jpg",
+  meenakari:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Meenakari.jpg/1280px-Meenakari.jpg",
+  jewelryDesigning:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Jewelry_designing_%28edited%29.jpg/1280px-Jewelry_designing_%28edited%29.jpg",
+  maangTikka:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Maang_Tikka.jpg/1280px-Maang_Tikka.jpg",
+  necklaceHimachali:
+    "https://upload.wikimedia.org/wikipedia/commons/3/32/Himachali_Gold_Necklace_with_Meenakari%2C_Kangra_Culture%2C_Himachal_Pradesh.jpg",
+  bridePortrait:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Bride_with_Indian_bridal_jewellery_IMG_3584.jpg/1280px-Bride_with_Indian_bridal_jewellery_IMG_3584.jpg",
+  brideHappy:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg/1280px-Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg",
+  bridalGold:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg/1280px-Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
+} as const;
+
+export type JewelleryImageKey = keyof typeof jewelleryImages;
+
+export function jewelleryImage(key: JewelleryImageKey): string {
+  return jewelleryImages[key];
 }
 
 export const categories: Category[] = [
@@ -32,25 +87,25 @@ export const categories: Category[] = [
     id: "rings",
     name: "Rings",
     description: "Solitaires, kundan bands and signets set by hand.",
-    image: imageUrl("1605100804763-247f67b3557e", 900),
+    image: jewelleryImage("ringDiamond"),
   },
   {
     id: "necklaces",
     name: "Necklaces",
     description: "Mangalsutra, temple chains and pendants to layer.",
-    image: imageUrl("1611591437281-460bfbe1220a", 900),
+    image: jewelleryImage("necklaceKundan"),
   },
   {
     id: "earrings",
     name: "Earrings",
     description: "Jhumkas, chandbali and quiet everyday studs.",
-    image: imageUrl("1573408301185-9146fe634ad0", 900),
+    image: jewelleryImage("earringsJhumka"),
   },
   {
     id: "bracelets",
     name: "Bracelets",
     description: "Tennis lines, gold bangles and charm bracelets.",
-    image: imageUrl("1611652022419-a9419f74343d", 900),
+    image: jewelleryImage("bangles916"),
   },
 ];
 
@@ -72,11 +127,11 @@ export const products: Product[] = [
       "Hand-finished in our Jaipur atelier",
     ],
     materials: "18k hallmarked gold · Lab-grown diamond",
-    image: imageUrl("1605100804763-247f67b3557e"),
+    image: jewelleryImage("ringDiamond"),
     gallery: [
-      imageUrl("1605100804763-247f67b3557e"),
-      imageUrl("1599643478518-a784e5dc4c8f"),
-      imageUrl("1620656798579-1984d9e87df7"),
+      jewelleryImage("ringDiamond"),
+      jewelleryImage("ringMughal"),
+      jewelleryImage("ringRuby"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -96,11 +151,11 @@ export const products: Product[] = [
       "Available in five Indian sizes",
     ],
     materials: "18k hallmarked white gold · Lab-grown diamond",
-    image: imageUrl("1599643478518-a784e5dc4c8f"),
+    image: jewelleryImage("ringMughal"),
     gallery: [
-      imageUrl("1599643478518-a784e5dc4c8f"),
-      imageUrl("1605100804763-247f67b3557e"),
-      imageUrl("1535632066927-ab7c9ab60908"),
+      jewelleryImage("ringMughal"),
+      jewelleryImage("ringDiamond"),
+      jewelleryImage("ringRuby"),
     ],
     featured: true,
     sizes: ringSizes,
@@ -119,11 +174,11 @@ export const products: Product[] = [
       "Made to order in 3 weeks",
     ],
     materials: "18k hallmarked gold · Lab-grown sapphire",
-    image: imageUrl("1620656798579-1984d9e87df7"),
+    image: jewelleryImage("ringRuby"),
     gallery: [
-      imageUrl("1620656798579-1984d9e87df7"),
-      imageUrl("1603974372039-adc49044b6bd"),
-      imageUrl("1535632066927-ab7c9ab60908"),
+      jewelleryImage("ringRuby"),
+      jewelleryImage("ringDiamond"),
+      jewelleryImage("ringMughal"),
     ],
     badge: "Limited",
     featured: true,
@@ -143,10 +198,10 @@ export const products: Product[] = [
       "Complimentary engraving available",
     ],
     materials: "22k BIS-hallmarked gold",
-    image: imageUrl("1617038220319-276d3cfab638"),
+    image: jewelleryImage("ringRuby"),
     gallery: [
-      imageUrl("1617038220319-276d3cfab638"),
-      imageUrl("1603974372039-adc49044b6bd"),
+      jewelleryImage("ringRuby"),
+      jewelleryImage("ringMughal"),
     ],
     sizes: ringSizes,
   },
@@ -164,11 +219,11 @@ export const products: Product[] = [
       "45cm chain with 2cm extender",
     ],
     materials: "22k hallmarked gold · Polki diamond · Enamel",
-    image: imageUrl("1611591437281-460bfbe1220a"),
+    image: jewelleryImage("necklaceKundan"),
     gallery: [
-      imageUrl("1611591437281-460bfbe1220a"),
-      imageUrl("1599459183200-59c7687a0275"),
-      imageUrl("1515562141207-7a88fb7ce338"),
+      jewelleryImage("necklaceKundan"),
+      jewelleryImage("necklaceHansli"),
+      jewelleryImage("templeJewellery"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -187,10 +242,10 @@ export const products: Product[] = [
       "42cm chain",
     ],
     materials: "18k hallmarked gold · Freshwater pearl",
-    image: imageUrl("1602173574767-37ac01994b2a"),
+    image: jewelleryImage("necklaceHansli"),
     gallery: [
-      imageUrl("1602173574767-37ac01994b2a"),
-      imageUrl("1515562141207-7a88fb7ce338"),
+      jewelleryImage("necklaceHansli"),
+      jewelleryImage("necklaceTraditional"),
     ],
     featured: true,
   },
@@ -208,10 +263,10 @@ export const products: Product[] = [
       "50cm length with adjustable clasp",
     ],
     materials: "22k BIS-hallmarked gold",
-    image: imageUrl("1515562141207-7a88fb7ce338"),
+    image: jewelleryImage("templeJewellery"),
     gallery: [
-      imageUrl("1515562141207-7a88fb7ce338"),
-      imageUrl("1602173574767-37ac01994b2a"),
+      jewelleryImage("templeJewellery"),
+      jewelleryImage("necklaceTraditional"),
     ],
     badge: "New",
   },
@@ -229,10 +284,10 @@ export const products: Product[] = [
       "48cm chain with 2cm extender",
     ],
     materials: "18k hallmarked gold · Lab-grown diamond",
-    image: imageUrl("1599459183200-59c7687a0275"),
+    image: jewelleryImage("mangalsutraDiamond"),
     gallery: [
-      imageUrl("1599459183200-59c7687a0275"),
-      imageUrl("1611591437281-460bfbe1220a"),
+      jewelleryImage("mangalsutraDiamond"),
+      jewelleryImage("mangalsutraClassic"),
     ],
     badge: "Bestseller",
   },
@@ -250,10 +305,10 @@ export const products: Product[] = [
       "Sold as a pair",
     ],
     materials: "18k hallmarked gold · Freshwater pearl",
-    image: imageUrl("1573408301185-9146fe634ad0"),
+    image: jewelleryImage("earringsIndian"),
     gallery: [
-      imageUrl("1573408301185-9146fe634ad0"),
-      imageUrl("1610694955371-d4a3e0ce4b52"),
+      jewelleryImage("earringsIndian"),
+      jewelleryImage("earringsJhumka"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -272,10 +327,10 @@ export const products: Product[] = [
       "Post and butterfly fitting",
     ],
     materials: "18k hallmarked white gold · Lab-grown diamond",
-    image: imageUrl("1627293509201-cd0c780043e6"),
+    image: jewelleryImage("earringsChandbali"),
     gallery: [
-      imageUrl("1627293509201-cd0c780043e6"),
-      imageUrl("1611085583191-a3b181a88401"),
+      jewelleryImage("earringsChandbali"),
+      jewelleryImage("earringsKemp"),
     ],
     featured: true,
   },
@@ -293,10 +348,10 @@ export const products: Product[] = [
       "Sold as a pair",
     ],
     materials: "22k BIS-hallmarked gold",
-    image: imageUrl("1611085583191-a3b181a88401"),
+    image: jewelleryImage("earringsJhumka"),
     gallery: [
-      imageUrl("1611085583191-a3b181a88401"),
-      imageUrl("1573408301185-9146fe634ad0"),
+      jewelleryImage("earringsJhumka"),
+      jewelleryImage("earringsKemp"),
     ],
     badge: "New",
     featured: true,
@@ -315,10 +370,10 @@ export const products: Product[] = [
       "Sold singly",
     ],
     materials: "18k hallmarked gold",
-    image: imageUrl("1610694955371-d4a3e0ce4b52"),
+    image: jewelleryImage("earringsKemp"),
     gallery: [
-      imageUrl("1610694955371-d4a3e0ce4b52"),
-      imageUrl("1617038220319-276d3cfab638"),
+      jewelleryImage("earringsKemp"),
+      jewelleryImage("earringsIndian"),
     ],
   },
   {
@@ -336,11 +391,11 @@ export const products: Product[] = [
       "Double-lock box clasp",
     ],
     materials: "18k hallmarked white gold · Lab-grown diamond",
-    image: imageUrl("1611652022419-a9419f74343d"),
+    image: jewelleryImage("braceletMet23"),
     gallery: [
-      imageUrl("1611652022419-a9419f74343d"),
-      imageUrl("1619119069152-a2b331eb392a"),
-      imageUrl("1596944924616-7b38e7cfac36"),
+      jewelleryImage("braceletMet23"),
+      jewelleryImage("braceletMet27"),
+      jewelleryImage("braceletMughal"),
     ],
     featured: true,
   },
@@ -358,10 +413,10 @@ export const products: Product[] = [
       "Hand-woven in the Jaipur atelier",
     ],
     materials: "18k gold vermeil · 925 sterling silver",
-    image: imageUrl("1603974372039-adc49044b6bd"),
+    image: jewelleryImage("bangles916"),
     gallery: [
-      imageUrl("1603974372039-adc49044b6bd"),
-      imageUrl("1598560917505-59a3ad559071"),
+      jewelleryImage("bangles916"),
+      jewelleryImage("kadaSapphire"),
     ],
     badge: "New",
   },
@@ -379,10 +434,10 @@ export const products: Product[] = [
       "Additional charms sold separately",
     ],
     materials: "18k hallmarked yellow gold",
-    image: imageUrl("1598560917505-59a3ad559071"),
+    image: jewelleryImage("braceletMet27"),
     gallery: [
-      imageUrl("1598560917505-59a3ad559071"),
-      imageUrl("1611652022419-a9419f74343d"),
+      jewelleryImage("braceletMet27"),
+      jewelleryImage("braceletMet23"),
     ],
   },
 ];

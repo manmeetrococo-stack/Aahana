@@ -28,6 +28,7 @@ const columns = [
       { href: "/contact#shipping", label: "Shipping & returns" },
       { href: "/contact#sizes", label: "Size guide" },
       { href: "/cart", label: "Your cart" },
+      { href: "/credits", label: "Image credits" },
     ],
   },
 ];
