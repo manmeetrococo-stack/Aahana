@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { ContactForm } from "@/components/contact/contact-form";
 import { formatPrice, shippingThreshold } from "@/lib/products";
@@ -110,6 +110,16 @@ export default function ContactPage() {
                 </div>
               </li>
             </ul>
+
+            <a
+              href="https://wa.me/919829001234?text=Hello%20Aahana%2C%20I%27d%20like%20some%20help%20choosing%20a%20piece."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex h-11 items-center gap-2 rounded-sm border border-border bg-background px-5 text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-foreground transition-colors hover:border-gold hover:text-gold"
+            >
+              <MessageCircle className="size-4" strokeWidth={1.6} />
+              Chat on WhatsApp
+            </a>
 
             <div className="mt-8 rounded-md border border-gold/30 bg-sand/50 p-5 text-sm">
               <p className="font-display text-lg text-foreground">

@@ -41,6 +41,7 @@ export function ProductPurchase({ product }: { product: Product }) {
   const total = product.price * quantity;
 
   return (
+    <>
     <div>
       <p className="text-[0.65rem] uppercase tracking-[0.24em] text-gold">
         {product.category}
@@ -184,5 +185,41 @@ export function ProductPurchase({ product }: { product: Product }) {
         </li>
       </ul>
     </div>
+
+    <div
+      role="region"
+      aria-label="Quick add to bag"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 px-4 pb-[calc(0.65rem+env(safe-area-inset-bottom))] pt-3 shadow-[0_-12px_40px_-30px_rgba(40,30,20,0.7)] backdrop-blur-md lg:hidden"
+    >
+      <div className="mx-auto flex w-full max-w-3xl items-center gap-3">
+        <div className="min-w-0 flex-1">
+          <p className="truncate text-[0.7rem] text-muted-foreground">
+            {product.name}
+            {size ? ` · Size ${size}` : ""}
+          </p>
+          <p className="text-sm font-medium tabular-nums text-foreground">
+            {formatPrice(total)}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={handleAdd}
+          className={cn(
+            "flex h-11 shrink-0 items-center justify-center gap-2 rounded-sm px-5 text-[0.68rem] font-semibold uppercase tracking-[0.16em] transition-colors",
+            added ? "bg-emerald-700 text-white" : "bg-primary text-primary-foreground"
+          )}
+        >
+          {added ? (
+            <>
+              <Check className="size-4" />
+              Added
+            </>
+          ) : (
+            "Add to bag"
+          )}
+        </button>
+      </div>
+    </div>
+    </>
   );
 }
