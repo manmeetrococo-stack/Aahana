@@ -27,31 +27,34 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Aurélie — Fine Jewellery",
-    template: "%s · Aurélie",
+    default: "Aahana — Fine Jewellery",
+    template: "%s · Aahana",
   },
   description:
-    "Hand-finished fine jewellery in recycled gold and responsibly sourced stones. Rings, necklaces, earrings and bracelets, made slowly in Paris.",
+    "Handcrafted Indian fine jewellery in BIS-hallmarked gold, kundan, polki and responsibly sourced stones. Rings, mangalsutra, jhumkas and bangles, made slowly in Jaipur.",
   keywords: [
     "fine jewellery",
     "gold rings",
     "diamond necklaces",
     "pearl earrings",
-    "recycled gold",
-    "Aurélie atelier",
+    "BIS-hallmarked gold",
+    "kundan jewellery",
+    "mangalsutra",
+    "jhumka earrings",
+    "Aahana Jaipur",
   ],
   openGraph: {
-    title: "Aurélie — Fine Jewellery",
+    title: "Aahana — Fine Jewellery",
     description:
-      "Hand-finished fine jewellery in recycled gold and responsibly sourced stones.",
+      "Handcrafted Indian fine jewellery in BIS-hallmarked gold, kundan and responsibly sourced stones.",
     type: "website",
-    siteName: "Aurélie",
+    siteName: "Aahana",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aurélie — Fine Jewellery",
+    title: "Aahana — Fine Jewellery",
     description:
-      "Hand-finished fine jewellery in recycled gold and responsibly sourced stones.",
+      "Handcrafted Indian fine jewellery in BIS-hallmarked gold, kundan and responsibly sourced stones.",
   },
   robots: { index: true, follow: true },
 };

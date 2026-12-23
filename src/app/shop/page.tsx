@@ -6,7 +6,7 @@ import { ShopClient } from "@/components/shop/shop-client";
 export const metadata: Metadata = {
   title: "The collection",
   description:
-    "Shop handmade rings, necklaces, earrings and bracelets in recycled 18k gold, lab-grown diamonds and freshwater pearls.",
+    "Shop handcrafted Indian jewellery — kundan rings, mangalsutra, jhumka earrings and gold bangles in BIS-hallmarked gold.",
 };
 
 export default async function ShopPage({
@@ -40,8 +40,8 @@ export default async function ShopPage({
               Pieces to live in
             </h1>
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Every piece is hand-finished in our Paris atelier in recycled 18k
-              gold. Choose a category, or browse everything we make.
+              Every piece is handcrafted in our Jaipur haveli in BIS-hallmarked gold,
+              kundan and polki. Choose a category, or browse everything we make.
             </p>
           </div>
         </div>

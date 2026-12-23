@@ -4,7 +4,7 @@ import { CartView } from "@/components/cart/cart-view";
 
 export const metadata: Metadata = {
   title: "Your bag",
-  description: "Review the pieces in your Aurélie bag.",
+  description: "Review the pieces in your Aahana bag.",
   robots: { index: false, follow: false },
 };
 

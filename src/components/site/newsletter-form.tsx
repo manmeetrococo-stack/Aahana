@@ -41,7 +41,7 @@ export function NewsletterForm({ tone = "dark" }: { tone?: "dark" | "light" }) {
       setStatus("success");
       setMessage("You're on the list. Look out for our next letter.");
       setEmail("");
-      toast.success("Welcome to Aurélie", {
+      toast.success("Welcome to Aahana", {
         description: "You're on the list for new pieces and atelier stories.",
       });
     } catch {

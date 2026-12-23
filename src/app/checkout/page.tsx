@@ -4,7 +4,7 @@ import { CheckoutForm } from "@/components/checkout/checkout-form";
 
 export const metadata: Metadata = {
   title: "Checkout",
-  description: "Complete your Aurélie order securely.",
+  description: "Complete your Aahana order securely.",
   robots: { index: false, follow: false },
 };
 

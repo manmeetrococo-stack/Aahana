@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: product.name,
     description: product.description.slice(0, 155),
     openGraph: {
-      title: `${product.name} · Aurélie`,
+      title: `${product.name} · Aahana`,
       description: product.description.slice(0, 155),
       images: [{ url: product.image }],
     },
@@ -99,9 +99,9 @@ export default async function ProductPage({ params }: PageProps) {
               Made to be examined
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              Every Aurélie piece arrives in a recycled linen box with a care
-              card and its own atelier record. Questions before you buy? Our
-              team replies within one working day.
+              Every Aahana piece arrives in a silk potli pouch with a care card,
+              certificate of authenticity and GST invoice. Questions before you
+              buy? Our Jaipur team replies within one working day.
             </p>
             <Link
               href="/contact"
@@ -134,7 +134,7 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Made from {product.materials.toLowerCase()}. Store separately
+                  Made from {product.materials}. Store separately
                   in the pouch provided, keep away from perfume and chlorine,
                   and clean gently with the soft cloth included. Complimentary
                   lifetime cleaning and repairs are included with every piece.
@@ -148,10 +148,10 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Complimentary insured shipping on orders over{" "}
+                  Complimentary insured shipping across India on orders over{" "}
                   {formatPrice(shippingThreshold)}. In-stock pieces leave the
-                  atelier in 1–3 working days. Made-to-order pieces take up to
-                  three weeks. Returns are accepted within 30 days in original
+                  Jaipur atelier in 1–3 working days. Made-to-order pieces take up
+                  to three weeks. Returns are accepted within 30 days in original
                   condition; engraved pieces are final sale.
                 </p>
               </AccordionContent>
@@ -163,7 +163,7 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Rings are sized in US numbers. If you are between sizes, choose
+                  Rings are sized in Indian numbers. If you are between sizes, choose
                   the larger size — resizing is complimentary within the first
                   year. Bracelets are adjustable unless marked otherwise.{" "}
                   <Link href="/contact#sizes" className="underline underline-offset-2 hover:text-foreground">
@@ -195,7 +195,7 @@ export default async function ProductPage({ params }: PageProps) {
               two pieces leave the bench identical.”
             </p>
             <p className="mt-5 text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              The Aurélie bench · Paris
+              The Aahana bench · Jaipur
             </p>
           </div>
         </div>

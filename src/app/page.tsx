@@ -14,16 +14,22 @@ import {
 
 import { ProductCard } from "@/components/product-card";
 import { NewsletterForm } from "@/components/site/newsletter-form";
-import { categories, formatPrice, imageUrl, products } from "@/lib/products";
+import {
+  categories,
+  formatPrice,
+  imageUrl,
+  products,
+  shippingThreshold,
+} from "@/lib/products";
 
 const featured = products.filter((product) => product.featured).slice(0, 4);
-const heroProduct = products.find((product) => product.slug === "solitaire-halo-ring")!;
+const heroProduct = products.find((product) => product.slug === "meera-solitaire-halo-ring")!;
 
 const assurances = [
   {
     icon: Truck,
     title: "Complimentary shipping",
-    text: "On all orders over $150",
+    text: `On all orders over ${formatPrice(shippingThreshold)}`,
   },
   {
     icon: RotateCcw,
@@ -37,8 +43,8 @@ const assurances = [
   },
   {
     icon: Leaf,
-    title: "Recycled 18k gold",
-    text: "Traceable, responsibly sourced",
+    title: "BIS-hallmarked gold",
+    text: "22k gold, assay certified",
   },
 ];
 
@@ -47,13 +53,13 @@ const promises = [
     number: "01",
     icon: Gem,
     title: "Materials worth keeping",
-    text: "Recycled 18k gold, lab-grown diamonds and freshwater pearls chosen for lustre, not marketing.",
+    text: "BIS-hallmarked 22k gold, kundan, polki and freshwater pearls chosen for craft, not marketing.",
   },
   {
     number: "02",
     icon: HandHeart,
     title: "Made by hand, slowly",
-    text: "Every setting is finished at the bench in our Paris atelier. Small batches, no shortcuts.",
+    text: "Every setting is finished at the bench in our Jaipur haveli. Small batches, no shortcuts.",
   },
   {
     number: "03",
@@ -71,15 +77,15 @@ export default function HomePage() {
           <div className="animate-rise max-w-xl">
             <div className="flex items-center gap-3">
               <span className="h-px w-10 bg-gold" />
-              <p className="eyebrow">Fine jewellery · Paris atelier</p>
+              <p className="eyebrow">Fine jewellery · Jaipur atelier</p>
             </div>
             <h1 className="mt-6 font-display text-[2.7rem] font-light leading-[0.98] tracking-tight text-foreground sm:text-6xl lg:text-[4.4rem]">
               Jewellery that
               <span className="italic text-gold"> outlives</span> the moment.
             </h1>
             <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground sm:text-[1.05rem]">
-              Sculptural gold, hand-set stones and pearls chosen one by one.
-              Made to be worn every day, then passed on.
+              Kundan, polki and hand-set diamonds in BIS-hallmarked gold.
+              Made to be worn every day, then passed to the next generation.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -101,11 +107,11 @@ export default function HomePage() {
             <ul className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.68rem] uppercase tracking-[0.16em] text-muted-foreground">
               <li className="flex items-center gap-2">
                 <span className="size-1 rounded-full bg-gold" />
-                Recycled 18k gold
+                BIS-hallmarked 22k gold
               </li>
               <li className="flex items-center gap-2">
                 <span className="size-1 rounded-full bg-gold" />
-                Hand-finished
+                Handcrafted in Jaipur
               </li>
               <li className="flex items-center gap-2">
                 <span className="size-1 rounded-full bg-gold" />
@@ -151,7 +157,7 @@ export default function HomePage() {
             </div>
 
             <p className="mt-9 hidden justify-end pr-1 text-[0.6rem] uppercase tracking-[0.28em] text-muted-foreground sm:flex">
-              Atelier no. 01 — Paris
+              Atelier no. 01 — Jaipur
             </p>
           </div>
         </div>
@@ -180,7 +186,7 @@ export default function HomePage() {
           <div className="max-w-lg">
             <p className="eyebrow">Shop by category</p>
             <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
-              Find your everyday piece
+              Find your everyday heirloom
             </h2>
           </div>
           <Link
@@ -265,22 +271,22 @@ export default function HomePage() {
               />
             </div>
             <div className="absolute -bottom-6 -right-2 hidden w-44 rounded-md border border-border bg-background p-5 text-center shadow-[0_24px_60px_-40px_rgba(40,30,20,0.7)] sm:block lg:-right-6 lg:w-52">
-              <p className="font-display text-4xl font-light text-gold">18k</p>
+              <p className="font-display text-4xl font-light text-gold">22k</p>
               <p className="mt-1 text-[0.62rem] uppercase tracking-[0.18em] text-muted-foreground">
-                Recycled gold, never mined new
+                BIS-hallmarked, responsibly sourced
               </p>
             </div>
           </div>
 
           <div className="max-w-xl">
-            <p className="eyebrow">Inside the atelier</p>
+            <p className="eyebrow">Inside the haveli</p>
             <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
-              Made slowly, by hand, in Paris
+              Made slowly, by hand, in Jaipur
             </h2>
             <p className="mt-5 text-[0.95rem] leading-relaxed text-muted-foreground">
-              Aurélie began with a simple frustration: fine jewellery had become
-              something to keep in a box. We make pieces you can wear to the
-              market, to dinner and every ordinary day in between.
+              Aahana began in a Jaipur haveli with a simple idea: fine jewellery
+              should be worn, not locked away. We make pieces for weddings,
+              festivals and every ordinary day in between.
             </p>
 
             <dl className="mt-8 border-t border-border">
@@ -330,14 +336,14 @@ export default function HomePage() {
             <div className="mx-auto flex h-full w-full max-w-7xl items-center px-4 sm:px-6 lg:px-8">
               <div className="max-w-md text-background">
                 <p className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-gold-soft">
-                  The evening edit
+                  The festive edit
                 </p>
                 <h2 className="mt-4 font-display text-4xl font-light leading-[1.05] sm:text-5xl">
                   A little gold goes a long way.
                 </h2>
                 <p className="mt-4 text-sm leading-relaxed text-background/80">
-                  Fine lines, quiet shine and pieces that work from morning
-                  coffee to the last glass of the night.
+                  Kundan, polki and quiet gold for the season of celebration —
+                  pieces that work from morning puja to the last dance of the night.
                 </p>
                 <Link
                   href="/shop"
@@ -356,13 +362,13 @@ export default function HomePage() {
         <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8 lg:py-24">
           <div>
             <p className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-gold-soft">
-              The Aurélie letter
+              The Aahana letter
             </p>
             <h2 className="mt-4 font-display text-4xl font-light leading-tight sm:text-5xl">
               First look, before anyone else.
             </h2>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-background/70">
-              New pieces, atelier notes and the occasional private preview.
+              New pieces, atelier notes and private festive previews.
               One letter a month, no noise.
             </p>
           </div>

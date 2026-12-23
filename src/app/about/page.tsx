@@ -14,24 +14,24 @@ import { imageUrl } from "@/lib/products";
 export const metadata: Metadata = {
   title: "Our story",
   description:
-    "Aurélie is a Paris jewellery atelier making fine pieces in recycled 18k gold, by hand and in small batches.",
+    "Aahana is a Jaipur jewellery atelier making kundan, polki and BIS-hallmarked gold pieces by hand, in small batches.",
 };
 
 const principles = [
   {
     icon: Leaf,
-    title: "Recycled gold",
-    text: "We use 100% recycled 18k gold. No newly mined metal, no compromise on quality.",
+    title: "BIS-hallmarked gold",
+    text: "Every piece is made in 22k or 18k BIS-hallmarked gold, assay certified and responsibly sourced.",
   },
   {
     icon: Gem,
-    title: "Chosen stones",
-    text: "Lab-grown diamonds and freshwater pearls, selected for cut and lustre by hand.",
+    title: "Kundan & polki",
+    text: "Uncut polki diamonds, kundan settings and freshwater pearls, chosen by hand for cut and lustre.",
   },
   {
     icon: HandHeart,
     title: "Small batches",
-    text: "Most pieces are made in runs of twenty or fewer, finished at the bench in Paris.",
+    text: "Most pieces are made in runs of twenty or fewer, finished at the bench in Jaipur.",
   },
   {
     icon: ShieldCheck,
@@ -51,15 +51,14 @@ export default function AboutPage() {
               Jewellery for the life you actually live.
             </h1>
             <p className="mt-5 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Aurélie is a small atelier in the Marais, making fine jewellery
-              that is quietly extraordinary — pieces you can wear to the market,
-              to dinner and every ordinary day in between.
+              Aahana is a small atelier in Jaipur, making Indian fine jewellery that
+              is quietly extraordinary — pieces you can wear to a wedding, to the
+              office and every ordinary day in between.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              We started with a frustration: beautiful jewellery had become
-              something to keep in a box. So we make pieces that are sturdy
-              enough for daily life and refined enough for the evenings that
-              matter.
+              We grew up watching heirloom jewellery come out only for weddings, then
+              return to the locker. So we make pieces that are sturdy enough for
+              daily life and refined enough for the biggest days of all.
             </p>
             <Link
               href="/shop"
@@ -130,7 +129,7 @@ export default function AboutPage() {
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               Fine jewellery should be honest about what it is made of. These are
-              the four things every Aurélie piece shares.
+              the four things every Aahana piece shares.
             </p>
           </div>
 
@@ -210,9 +209,9 @@ export default function AboutPage() {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Every Aurélie piece includes complimentary cleaning and repairs
+                  Every Aahana piece includes complimentary cleaning and repairs
                   for life, including clasp replacement and re-tipping of claws.
-                  Email care@aurelie.com with a photo and we will arrange insured
+                  Email care@aahana.com with a photo and we will arrange insured
                   shipping both ways.
                 </p>
               </AccordionContent>

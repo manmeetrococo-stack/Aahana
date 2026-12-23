@@ -272,7 +272,7 @@ export function CartView() {
             </li>
             <li className="flex items-center gap-2">
               <LockKeyhole className="size-3.5 text-gold" strokeWidth={1.5} />
-              Insured, tracked delivery
+              Insured delivery across India
             </li>
           </ul>
         </aside>

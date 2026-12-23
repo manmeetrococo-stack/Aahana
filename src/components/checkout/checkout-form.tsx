@@ -57,7 +57,7 @@ const initialFields: Fields = {
   address: "",
   city: "",
   postalCode: "",
-  country: "",
+  country: "India",
   notes: "",
 };
 
@@ -284,9 +284,10 @@ export function CheckoutForm() {
         <div className="mt-5 flex gap-3 rounded-md border border-gold/30 bg-sand/60 p-4 text-sm text-muted-foreground">
           <LockKeyhole className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.6} />
           <p>
-            Next, a secure payment link will arrive at {order.email} within a few
-            minutes. Your pieces are reserved once payment clears, and we&apos;ll
-            email tracking as soon as they leave the atelier.
+            Next, a secure UPI or card payment link will arrive at {order.email}
+            within a few minutes, along with your GST invoice. Your pieces are
+            reserved once payment clears, and we&apos;ll email tracking as soon as
+            they leave the Jaipur atelier.
           </p>
         </div>
 
@@ -342,7 +343,7 @@ export function CheckoutForm() {
         </h1>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           Tell us where to send your pieces. No card details are collected on
-          this page — we&apos;ll email a secure payment link after you confirm.
+          this page — we&apos;ll email a secure UPI or card payment link after you confirm.
         </p>
       </div>
 
@@ -522,6 +523,7 @@ export function CheckoutForm() {
                     )}
                   >
                     <option value="">Select country</option>
+                    <option>India</option>
                     <option>United States</option>
                     <option>United Kingdom</option>
                     <option>France</option>
@@ -564,10 +566,10 @@ export function CheckoutForm() {
               <div className="mt-4 flex gap-3 rounded-md border border-border bg-sand/50 p-4">
                 <ShieldCheck className="mt-0.5 size-5 shrink-0 text-gold" strokeWidth={1.5} />
                 <div className="text-sm">
-                  <p className="font-medium text-foreground">Secure payment link</p>
+                  <p className="font-medium text-foreground">Secure UPI or card payment</p>
                   <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
-                    After you confirm, we email a one-time payment link. Your card
-                    details are never entered or stored on this site.
+                    After you confirm, we email a one-time UPI or card payment link.
+                    No payment details are entered or stored on this site.
                   </p>
                 </div>
               </div>
@@ -677,7 +679,7 @@ export function CheckoutForm() {
           <ul className="mt-5 space-y-2 border-t border-border pt-4 text-xs text-muted-foreground">
             <li className="flex items-center gap-2">
               <Check className="size-3.5 text-gold" strokeWidth={2} />
-              Certificate of authenticity included
+              Certificate of authenticity and GST invoice included
             </li>
             <li className="flex items-center gap-2">
               <Check className="size-3.5 text-gold" strokeWidth={2} />
@@ -685,7 +687,7 @@ export function CheckoutForm() {
             </li>
             <li className="flex items-center gap-2">
               <Check className="size-3.5 text-gold" strokeWidth={2} />
-              Insured, tracked delivery
+              Insured delivery across India
             </li>
           </ul>
         </aside>

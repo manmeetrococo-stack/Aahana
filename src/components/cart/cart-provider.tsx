@@ -33,7 +33,7 @@ type CartContextValue = {
   clearCart: () => void;
 };
 
-const STORAGE_KEY = "aurelie-cart-v1";
+const STORAGE_KEY = "aahana-cart-v1";
 const CartContext = createContext<CartContextValue | null>(null);
 const catalog = new Map(products.map((product) => [product.slug, product]));
 

@@ -15,7 +15,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { Input } from "@/components/ui/input";
-import { products, formatPrice } from "@/lib/products";
+import { products, formatPrice, shippingThreshold } from "@/lib/products";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
@@ -32,10 +32,10 @@ function Logo({ onClick }: { onClick?: () => void }) {
     <Link
       href="/"
       onClick={onClick}
-      aria-label="Aurélie — home"
+      aria-label="Aahana — home"
       className="font-display text-2xl leading-none tracking-[0.34em] text-foreground transition-opacity hover:opacity-80"
     >
-      AURÉLIE
+      AAHANA
     </Link>
   );
 }
@@ -84,7 +84,7 @@ export function SiteHeader() {
   return (
     <>
       <div className="bg-ink px-4 py-2 text-center text-[0.68rem] uppercase tracking-[0.22em] text-background/90">
-        Complimentary shipping over $150 · Lifetime care on every piece
+        Complimentary insured shipping over {formatPrice(shippingThreshold)} · BIS-hallmarked 22k gold
       </div>
 
       <header
@@ -138,9 +138,9 @@ export function SiteHeader() {
                   </nav>
                   <div className="border-t border-border px-6 py-5 text-sm text-muted-foreground">
                     <p className="font-display text-lg text-foreground">
-                      Made to be lived in.
+                      Heirlooms, made for today.
                     </p>
-                    <p className="mt-1">Fine jewellery, hand-finished in small batches.</p>
+                    <p className="mt-1">Fine jewellery, handcrafted in Jaipur.</p>
                   </div>
                 </div>
               </SheetContent>
@@ -202,7 +202,7 @@ export function SiteHeader() {
                 autoFocus
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Search rings, necklaces, pearls…"
+                placeholder="Search rings, jhumkas, mangalsutra…"
                 aria-label="Search jewellery"
                 className="h-11 border-0 bg-transparent px-0 text-base shadow-none focus-visible:ring-0"
               />

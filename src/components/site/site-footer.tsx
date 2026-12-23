@@ -41,36 +41,37 @@ export function SiteFooter() {
             <Link
               href="/"
               className="font-display text-2xl tracking-[0.34em] text-foreground"
-              aria-label="Aurélie — home"
+              aria-label="Aahana — home"
             >
-              AURÉLIE
+              AAHANA
             </Link>
             <p className="mt-5 font-display text-xl leading-snug text-foreground/90">
-              Fine jewellery, made slowly and worn for decades.
+              Indian fine jewellery, made slowly and worn for generations.
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Hand-finished in our Paris atelier with recycled gold and
-              responsibly sourced stones.
+              Handcrafted in our Jaipur haveli with BIS-hallmarked gold,
+              kundan, polki and responsibly sourced stones.
             </p>
 
             <div className="mt-7 space-y-3 text-sm text-muted-foreground">
               <a
-                href="mailto:care@aurelie.com"
+                href="mailto:care@aahana.com"
                 className="flex items-center gap-3 transition-colors hover:text-foreground"
               >
                 <Mail className="size-4 text-gold" strokeWidth={1.5} />
-                care@aurelie.com
+                care@aahana.com
               </a>
               <a
-                href="tel:+14155550142"
+                href="tel:+919829001234"
                 className="flex items-center gap-3 transition-colors hover:text-foreground"
               >
                 <Phone className="size-4 text-gold" strokeWidth={1.5} />
-                +1 (415) 555-0142
+                +91 98290 01234
               </a>
               <p className="flex items-center gap-3">
                 <MapPin className="size-4 shrink-0 text-gold" strokeWidth={1.5} />
-                12 Rue de Sévigné, 75004 Paris
+                17 Haveli Marg, Civil Lines,
+                Jaipur 302006, Rajasthan
               </p>
               <a
                 href="https://www.instagram.com/"
@@ -79,7 +80,7 @@ export function SiteFooter() {
                 className="flex items-center gap-3 transition-colors hover:text-foreground"
               >
                 <Instagram className="size-4 text-gold" strokeWidth={1.5} />
-                @aurelie.atelier
+                @aahana.jewels
               </a>
             </div>
           </div>
@@ -109,15 +110,15 @@ export function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-6 border-t border-border pt-7 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Aurélie Atelier. All rights reserved.
+            © {new Date().getFullYear()} Aahana Atelier. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <span className="flex items-center gap-2 text-xs font-medium text-muted-foreground">
               <LockKeyhole className="size-3.5 text-gold" strokeWidth={1.6} />
-              Secure checkout
+              BIS-hallmarked · GST invoice · Secure checkout
             </span>
             <div className="flex items-center gap-2">
-              {["Visa", "Mastercard", "Amex", "PayPal"].map((method) => (
+              {["UPI", "RuPay", "Visa", "Mastercard"].map((method) => (
                 <span
                   key={method}
                   className="rounded-sm border border-border bg-background px-2 py-1 text-[0.6rem] font-semibold uppercase tracking-wider text-muted-foreground"

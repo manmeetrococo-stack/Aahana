@@ -35,7 +35,7 @@ const catalog = new Map(products.map((product) => [product.slug, product]));
 
 function orderNumber() {
   const random = Math.floor(100000 + Math.random() * 900000);
-  return `AUR-${random}`;
+  return `AAH-${random}`;
 }
 
 export async function POST(request: Request) {
@@ -127,7 +127,7 @@ export async function POST(request: Request) {
       subtotal,
       shipping,
       total,
-      currency: "USD",
+      currency: "INR",
       email: customer.email,
       name: `${customer.firstName} ${customer.lastName}`,
       items: priced,

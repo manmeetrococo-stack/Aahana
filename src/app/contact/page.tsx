@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
 
 import { ContactForm } from "@/components/contact/contact-form";
+import { formatPrice, shippingThreshold } from "@/lib/products";
 import {
   Accordion,
   AccordionContent,
@@ -12,15 +13,15 @@ import {
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact the Aurélie atelier about an order, sizing, repairs or a private appointment in Paris.",
+    "Contact the Aahana atelier about an order, sizing, repairs or a private appointment in Jaipur.",
 };
 
 const ringSizes = [
-  { us: "5", eu: "49", uk: "J½", mm: "49.3" },
-  { us: "6", eu: "52", uk: "L½", mm: "51.9" },
-  { us: "7", eu: "54", uk: "N½", mm: "54.4" },
-  { us: "8", eu: "57", uk: "P½", mm: "57.0" },
-  { us: "9", eu: "59", uk: "R½", mm: "59.5" },
+  { india: "8", us: "4½", mm: "15.3" },
+  { india: "10", us: "5½", mm: "16.1" },
+  { india: "12", us: "6½", mm: "16.9" },
+  { india: "14", us: "7½", mm: "17.7" },
+  { india: "16", us: "8½", mm: "18.5" },
 ];
 
 export default function ContactPage() {
@@ -35,7 +36,7 @@ export default function ContactPage() {
             </h1>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
               Questions about a piece, a resizing, or a repair? A real person in
-              Paris reads every message and replies within one working day.
+              Jaipur reads every message and replies within one working day.
             </p>
           </div>
         </div>
@@ -55,10 +56,10 @@ export default function ContactPage() {
                     Email
                   </p>
                   <a
-                    href="mailto:care@aurelie.com"
+                    href="mailto:care@aahana.com"
                     className="mt-1 block font-medium text-foreground transition-colors hover:text-gold"
                   >
-                    care@aurelie.com
+                    care@aahana.com
                   </a>
                 </div>
               </li>
@@ -71,10 +72,10 @@ export default function ContactPage() {
                     Phone
                   </p>
                   <a
-                    href="tel:+14155550142"
+                    href="tel:+919829001234"
                     className="mt-1 block font-medium text-foreground transition-colors hover:text-gold"
                   >
-                    +1 (415) 555-0142
+                    +91 98290 01234
                   </a>
                 </div>
               </li>
@@ -87,9 +88,9 @@ export default function ContactPage() {
                     Atelier
                   </p>
                   <p className="mt-1 font-medium text-foreground">
-                    12 Rue de Sévigné
+                    17 Haveli Marg, Civil Lines
                     <br />
-                    75004 Paris, France
+                    Jaipur 302006, Rajasthan, India
                   </p>
                 </div>
               </li>
@@ -102,9 +103,9 @@ export default function ContactPage() {
                     Hours
                   </p>
                   <p className="mt-1 font-medium text-foreground">
-                    Mon–Fri, 10:00–18:00
+                    Mon–Sat, 10:30–19:00 IST
                     <br />
-                    Saturday by appointment
+                    Sunday by appointment
                   </p>
                 </div>
               </li>
@@ -139,25 +140,25 @@ export default function ContactPage() {
             <div className="rounded-md border border-border bg-background p-5">
               <h3 className="font-display text-xl">Delivery</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Complimentary insured shipping on orders over $150. In-stock
-                pieces leave the atelier in 1–3 working days; made-to-order
-                pieces take up to three weeks.
+                Complimentary insured shipping across India on orders over{" "}
+                {formatPrice(shippingThreshold)}. In-stock pieces leave the Jaipur
+                atelier in 1–3 working days; made-to-order pieces take up to three
+                weeks.
               </p>
             </div>
             <div className="rounded-md border border-border bg-background p-5">
               <h3 className="font-display text-xl">Returns</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 30 days from delivery, unworn and in original packaging. Engraved
-                and bespoke pieces are final sale. We cover return shipping on
-                faulty pieces.
+                and bespoke pieces are final sale. We cover return shipping across
+                India on faulty pieces.
               </p>
             </div>
             <div className="rounded-md border border-border bg-background p-5">
-              <h3 className="font-display text-xl">Duties</h3>
+              <h3 className="font-display text-xl">GST & billing</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Orders to the EU and UK are shipped duty paid. For other
-                destinations, any local duties or taxes are payable by the
-                recipient on delivery.
+                All prices include GST. A GST invoice is issued with every order.
+                International orders may attract local duties payable on delivery.
               </p>
             </div>
           </div>
@@ -182,18 +183,15 @@ export default function ContactPage() {
           <div className="overflow-hidden rounded-md border border-border">
             <table className="w-full text-sm">
               <caption className="sr-only">
-                Ring size conversion chart from US to EU, UK and millimetres
+                Indian ring size chart with US conversion and inside diameter in millimetres
               </caption>
               <thead className="bg-sand/70 text-left text-[0.65rem] uppercase tracking-[0.18em] text-muted-foreground">
                 <tr>
                   <th scope="col" className="px-4 py-3 font-medium sm:px-6">
+                    India
+                  </th>
+                  <th scope="col" className="px-4 py-3 font-medium sm:px-6">
                     US
-                  </th>
-                  <th scope="col" className="px-4 py-3 font-medium sm:px-6">
-                    EU
-                  </th>
-                  <th scope="col" className="px-4 py-3 font-medium sm:px-6">
-                    UK
                   </th>
                   <th scope="col" className="px-4 py-3 font-medium sm:px-6">
                     Inside Ø
@@ -202,12 +200,11 @@ export default function ContactPage() {
               </thead>
               <tbody className="divide-y divide-border bg-card">
                 {ringSizes.map((size) => (
-                  <tr key={size.us}>
+                  <tr key={size.india}>
                     <td className="px-4 py-3 tabular-nums text-foreground sm:px-6">
-                      {size.us}
+                      {size.india}
                     </td>
-                    <td className="px-4 py-3 tabular-nums sm:px-6">{size.eu}</td>
-                    <td className="px-4 py-3 sm:px-6">{size.uk}</td>
+                    <td className="px-4 py-3 tabular-nums sm:px-6">{size.us}</td>
                     <td className="px-4 py-3 tabular-nums sm:px-6">
                       {size.mm} mm
                     </td>
@@ -252,9 +249,9 @@ export default function ContactPage() {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  After you place an order we email a secure one-time payment link.
-                  We never ask for card details over email and card details are
-                  never entered or stored on this website.
+                  After you place an order we email a secure one-time UPI or card payment
+                  link. We never ask for payment details over email, and none are
+                  entered or stored on this website.
                 </p>
               </AccordionContent>
             </AccordionItem>
