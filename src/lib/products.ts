@@ -7,6 +7,12 @@ export type Category = {
   image: string;
 };
 
+export type ProductImage = {
+  src: string;
+  label: string;
+  alt: string;
+};
+
 export type Product = {
   slug: string;
   name: string;
@@ -17,7 +23,7 @@ export type Product = {
   details: string[];
   materials: string;
   image: string;
-  gallery: string[];
+  gallery: ProductImage[];
   badge?: "New" | "Bestseller" | "Limited";
   featured?: boolean;
   sizes?: string[];
@@ -82,6 +88,14 @@ export function jewelleryImage(key: JewelleryImageKey): string {
   return jewelleryImages[key];
 }
 
+function galleryImage(
+  key: JewelleryImageKey,
+  label: string,
+  alt: string
+): ProductImage {
+  return { src: jewelleryImages[key], label, alt };
+}
+
 export const categories: Category[] = [
   {
     id: "rings",
@@ -129,9 +143,10 @@ export const products: Product[] = [
     materials: "18k hallmarked gold · Lab-grown diamond",
     image: jewelleryImage("ringDiamond"),
     gallery: [
-      jewelleryImage("ringDiamond"),
-      jewelleryImage("ringMughal"),
-      jewelleryImage("ringRuby"),
+      galleryImage("ringDiamond", "Front", "Meera Solitaire Halo Ring — front view"),
+      galleryImage("ringRuby", "Stone detail", "Meera Solitaire Halo Ring — the centre stone and halo"),
+      galleryImage("ringMughal", "Alternate view", "Meera Solitaire Halo Ring — the band and setting"),
+      galleryImage("jewelleryDesigning", "At the bench", "Meera Solitaire Halo Ring — being finished at the Jaipur bench"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -153,9 +168,10 @@ export const products: Product[] = [
     materials: "18k hallmarked white gold · Lab-grown diamond",
     image: jewelleryImage("ringMughal"),
     gallery: [
-      jewelleryImage("ringMughal"),
-      jewelleryImage("ringDiamond"),
-      jewelleryImage("ringRuby"),
+      galleryImage("ringMughal", "Front", "Ananya Diamond Band — front view"),
+      galleryImage("ringDiamond", "Stone detail", "Ananya Diamond Band — the star-set diamonds"),
+      galleryImage("ringRuby", "Alternate view", "Ananya Diamond Band — the band profile"),
+      galleryImage("meenakari", "Hand finish", "Ananya Diamond Band — hand-finishing the band"),
     ],
     featured: true,
     sizes: ringSizes,
@@ -176,9 +192,10 @@ export const products: Product[] = [
     materials: "18k hallmarked gold · Lab-grown sapphire",
     image: jewelleryImage("ringRuby"),
     gallery: [
-      jewelleryImage("ringRuby"),
-      jewelleryImage("ringDiamond"),
-      jewelleryImage("ringMughal"),
+      galleryImage("ringRuby", "Front", "Gulabi Sapphire Ring — front view"),
+      galleryImage("ringDiamond", "Stone detail", "Gulabi Sapphire Ring — the cushion-cut sapphire"),
+      galleryImage("ringMughal", "Alternate view", "Gulabi Sapphire Ring — the sculpted claws"),
+      galleryImage("jewelleryDesigning", "At the bench", "Gulabi Sapphire Ring — being made to order at the bench"),
     ],
     badge: "Limited",
     featured: true,
@@ -200,8 +217,10 @@ export const products: Product[] = [
     materials: "22k BIS-hallmarked gold",
     image: jewelleryImage("ringRuby"),
     gallery: [
-      jewelleryImage("ringRuby"),
-      jewelleryImage("ringMughal"),
+      galleryImage("ringRuby", "Front", "Rani Signet Ring — front view"),
+      galleryImage("ringMughal", "Alternate view", "Rani Signet Ring — the domed face"),
+      galleryImage("ringDiamond", "Detail", "Rani Signet Ring — the engraved lotus border"),
+      galleryImage("meenakari", "Hand engraving", "Rani Signet Ring — the hand-engraved border"),
     ],
     sizes: ringSizes,
   },
@@ -221,9 +240,10 @@ export const products: Product[] = [
     materials: "22k hallmarked gold · Polki diamond · Enamel",
     image: jewelleryImage("necklaceKundan"),
     gallery: [
-      jewelleryImage("necklaceKundan"),
-      jewelleryImage("necklaceHansli"),
-      jewelleryImage("templeJewellery"),
+      galleryImage("necklaceKundan", "Front", "Lakshmi Kundan Pendant — front view"),
+      galleryImage("necklaceHansli", "Alternate view", "Lakshmi Kundan Pendant — the kundan setting"),
+      galleryImage("templeJewellery", "Setting detail", "Lakshmi Kundan Pendant — the polki stones and meenakari reverse"),
+      galleryImage("bridePortrait", "Styled", "Lakshmi Kundan Pendant — worn for a wedding"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -244,8 +264,10 @@ export const products: Product[] = [
     materials: "18k hallmarked gold · Freshwater pearl",
     image: jewelleryImage("necklaceHansli"),
     gallery: [
-      jewelleryImage("necklaceHansli"),
-      jewelleryImage("necklaceTraditional"),
+      galleryImage("necklaceHansli", "Front", "Moti Pearl Drop Necklace — front view"),
+      galleryImage("necklaceTraditional", "Alternate view", "Moti Pearl Drop Necklace — the pearl drop"),
+      galleryImage("meenakari", "Detail", "Moti Pearl Drop Necklace — the hand-set diamond cap"),
+      galleryImage("brideHappy", "Styled", "Moti Pearl Drop Necklace — worn on the neck"),
     ],
     featured: true,
   },
@@ -265,8 +287,10 @@ export const products: Product[] = [
     materials: "22k BIS-hallmarked gold",
     image: jewelleryImage("templeJewellery"),
     gallery: [
-      jewelleryImage("templeJewellery"),
-      jewelleryImage("necklaceTraditional"),
+      galleryImage("templeJewellery", "Front", "Sanjh Temple Chain — front view"),
+      galleryImage("necklaceTraditional", "Alternate view", "Sanjh Temple Chain — the chased motifs"),
+      galleryImage("necklaceKundan", "Detail", "Sanjh Temple Chain — the antique matte finish"),
+      galleryImage("bridePortrait", "Styled", "Sanjh Temple Chain — layered for a festive look"),
     ],
     badge: "New",
   },
@@ -286,8 +310,10 @@ export const products: Product[] = [
     materials: "18k hallmarked gold · Lab-grown diamond",
     image: jewelleryImage("mangalsutraDiamond"),
     gallery: [
-      jewelleryImage("mangalsutraDiamond"),
-      jewelleryImage("mangalsutraClassic"),
+      galleryImage("mangalsutraDiamond", "Front", "Aaina Mangalsutra — front view"),
+      galleryImage("mangalsutraClassic", "Alternate view", "Aaina Mangalsutra — the black bead strand"),
+      galleryImage("brideHappy", "Styled", "Aaina Mangalsutra — worn on the neck"),
+      galleryImage("meenakari", "Detail", "Aaina Mangalsutra — the centre diamond"),
     ],
     badge: "Bestseller",
   },
@@ -307,8 +333,10 @@ export const products: Product[] = [
     materials: "18k hallmarked gold · Freshwater pearl",
     image: jewelleryImage("earringsIndian"),
     gallery: [
-      jewelleryImage("earringsIndian"),
-      jewelleryImage("earringsJhumka"),
+      galleryImage("earringsIndian", "Front", "Moti Pearl Stud Earrings — front view"),
+      galleryImage("earringsJhumka", "Alternate view", "Moti Pearl Stud Earrings — the pearl posts"),
+      galleryImage("earringsKemp", "Detail", "Moti Pearl Stud Earrings — the gold setting"),
+      galleryImage("brideHappy", "Styled", "Moti Pearl Stud Earrings — worn as a pair"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -329,8 +357,10 @@ export const products: Product[] = [
     materials: "18k hallmarked white gold · Lab-grown diamond",
     image: jewelleryImage("earringsChandbali"),
     gallery: [
-      jewelleryImage("earringsChandbali"),
-      jewelleryImage("earringsKemp"),
+      galleryImage("earringsChandbali", "Front", "Chandbali Diamond Drops — front view"),
+      galleryImage("earringsKemp", "Alternate view", "Chandbali Diamond Drops — the crescent drops"),
+      galleryImage("earringsIndian", "Detail", "Chandbali Diamond Drops — the graduated stones"),
+      galleryImage("bridePortrait", "Styled", "Chandbali Diamond Drops — worn for the evening"),
     ],
     featured: true,
   },
@@ -350,8 +380,10 @@ export const products: Product[] = [
     materials: "22k BIS-hallmarked gold",
     image: jewelleryImage("earringsJhumka"),
     gallery: [
-      jewelleryImage("earringsJhumka"),
-      jewelleryImage("earringsKemp"),
+      galleryImage("earringsJhumka", "Front", "Jhumka Earrings — front view"),
+      galleryImage("earringsKemp", "Alternate view", "Jhumka Earrings — the bell dome"),
+      galleryImage("earringsIndian", "Detail", "Jhumka Earrings — the tiny hanging bells"),
+      galleryImage("brideHappy", "Styled", "Jhumka Earrings — worn for a wedding"),
     ],
     badge: "New",
     featured: true,
@@ -372,8 +404,10 @@ export const products: Product[] = [
     materials: "18k hallmarked gold",
     image: jewelleryImage("earringsKemp"),
     gallery: [
-      jewelleryImage("earringsKemp"),
-      jewelleryImage("earringsIndian"),
+      galleryImage("earringsKemp", "Front", "Kiran Ear Cuff — front view"),
+      galleryImage("earringsIndian", "Alternate view", "Kiran Ear Cuff — the curved cuff"),
+      galleryImage("earringsJhumka", "Detail", "Kiran Ear Cuff — the opening and fit"),
+      galleryImage("jewelleryDesigning", "At the bench", "Kiran Ear Cuff — being shaped at the bench"),
     ],
   },
   {
@@ -393,9 +427,10 @@ export const products: Product[] = [
     materials: "18k hallmarked white gold · Lab-grown diamond",
     image: jewelleryImage("braceletMet23"),
     gallery: [
-      jewelleryImage("braceletMet23"),
-      jewelleryImage("braceletMet27"),
-      jewelleryImage("braceletMughal"),
+      galleryImage("braceletMet23", "Front", "Naya Tennis Bracelet — front view"),
+      galleryImage("braceletMet27", "Alternate view", "Naya Tennis Bracelet — the claw-set line"),
+      galleryImage("braceletMughal", "Detail", "Naya Tennis Bracelet — the integrated clasp"),
+      galleryImage("bridalGold", "Styled", "Naya Tennis Bracelet — worn on the wrist"),
     ],
     featured: true,
   },
@@ -415,8 +450,10 @@ export const products: Product[] = [
     materials: "18k gold vermeil · 925 sterling silver",
     image: jewelleryImage("bangles916"),
     gallery: [
-      jewelleryImage("bangles916"),
-      jewelleryImage("kadaSapphire"),
+      galleryImage("bangles916", "Front", "Gota Gold Bangle — front view"),
+      galleryImage("kadaSapphire", "Alternate view", "Gota Gold Bangle — the woven strands"),
+      galleryImage("braceletMughal", "Detail", "Gota Gold Bangle — the open adjustable fit"),
+      galleryImage("bridalGold", "Styled", "Gota Gold Bangle — stacked for a wedding"),
     ],
     badge: "New",
   },
@@ -436,8 +473,10 @@ export const products: Product[] = [
     materials: "18k hallmarked yellow gold",
     image: jewelleryImage("braceletMet27"),
     gallery: [
-      jewelleryImage("braceletMet27"),
-      jewelleryImage("braceletMet23"),
+      galleryImage("braceletMet27", "Front", "Nazar Charm Bracelet — front view"),
+      galleryImage("braceletMet23", "Alternate view", "Nazar Charm Bracelet — the fine cable chain"),
+      galleryImage("kadaSapphire", "Detail", "Nazar Charm Bracelet — the engraved nazar charm"),
+      galleryImage("bridalGold", "Styled", "Nazar Charm Bracelet — worn on the wrist"),
     ],
   },
 ];
