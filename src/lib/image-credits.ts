@@ -252,4 +252,86 @@ export const imageCredits: ImageCredit[] = [
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
   },
+  {
+    title: "Happy Rainbow Love Hand With Costume Jewelry free creative commons (4001180062).jpg",
+    author: "D. Sharon Pruitt (Pink Sherbet Photography)",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Happy_Rainbow_Love_Hand_With_Costume_Jewelry_free_creative_commons_(4001180062).jpg",
+  },
+  {
+    title: "Ring becomes a fashion accessory.jpg",
+    author: "Mixegej217",
+    license: "CC0 1.0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Ring_becomes_a_fashion_accessory.jpg",
+  },
+  {
+    title: "Mehndi hands.jpg",
+    author: "Sutha Kamal",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Mehndi_hands.jpg",
+  },
+  {
+    title: "A married woman with a ring on finger.jpg",
+    author: "Shadrack D Nantomah",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:A_married_woman_with_a_ring_on_finger.jpg",
+  },
+  {
+    title: "Rajput bride.jpg",
+    author: "Wikimedia Commons contributor",
+    license: "CC BY 2.5",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.5/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Rajput_bride.jpg",
+  },
+  {
+    title:
+      "Bride offering her respects to God through a traditional gesture known as Namaskaram (01)-1.jpg",
+    author: "I. Mahesh (derivative work by Cart)",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Bride_offering_her_respects_to_God_through_a_traditional_gesture_known_as_Namaskaram_(01)-1.jpg",
+  },
+  {
+    title: "Woman with a scarf and bangles, Rajasthan (6358519671).jpg",
+    author: "Christopher Michel",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Woman_with_a_scarf_and_bangles,_Rajasthan_(6358519671).jpg",
+  },
+  {
+    title: "Kangan - the Ceremonial bangle.jpg",
+    author: "Prakhar Chaudhary",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Kangan_-_the_Ceremonial_bangle.jpg",
+  },
+  {
+    title: "Bharatanatyam dance perforamance by pratibha kini.jpg",
+    author: "Bobinson",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Bharatanatyam_dance_perforamance_by_pratibha_kini.jpg",
+  },
+  {
+    title: "Bharatanatyam dancer amrutha naresh rao 1.jpg",
+    author: "Bobinson",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bharatanatyam_dancer_amrutha_naresh_rao_1.jpg",
+  },
+  {
+    title: "Bharatanatyam dancer munnar.jpg",
+    author: "Wanterlust678",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Bharatanatyam_dancer_munnar.jpg",
+  },
 ];
