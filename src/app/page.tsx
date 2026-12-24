@@ -24,7 +24,7 @@ import {
 } from "@/lib/products";
 
 const featured = products.filter((product) => product.featured).slice(0, 4);
-const heroProduct = products.find((product) => product.slug === "meera-solitaire-halo-ring")!;
+const heroProduct = products.find((product) => product.slug === "jhumka-earrings")!;
 
 const assurances = [
   {
@@ -123,39 +123,66 @@ export default function HomePage() {
           </Reveal>
 
           <Reveal className="relative" delay={0.12}>
-            <div className="relative overflow-hidden rounded-md bg-sand">
-              <div className="relative aspect-[4/5] sm:aspect-square lg:aspect-[4/5]">
-                <Image
-                  src={jewelleryImage("bridePortrait")}
-                  alt="An Indian bride wearing traditional gold and kundan bridal jewellery"
-                  fill
-                  priority
-                  sizes="(max-width: 1024px) 100vw, 48vw"
-                  className="object-cover"
-                />
-              </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
-            </div>
+            <div className="relative mx-auto max-w-[34rem] lg:max-w-none">
+              <div className="grid grid-cols-5 gap-3 sm:gap-4">
+                <div className="relative col-span-3 aspect-[3/4] overflow-hidden rounded-md bg-sand">
+                  <Image
+                    src={jewelleryImage("earringsButterfly")}
+                    alt="Gold-tone butterfly jhumka earrings with hand-set stones"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 62vw, 30vw"
+                    className="object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent" />
+                  <span className="absolute left-4 top-4 rounded-full bg-background/90 px-3 py-1 text-[0.58rem] uppercase tracking-[0.2em] text-foreground backdrop-blur">
+                    New in
+                  </span>
+                </div>
 
-            <div className="absolute -bottom-5 left-4 right-4 flex items-center justify-between gap-4 rounded-md border border-border/70 bg-background/95 p-4 shadow-[0_24px_60px_-38px_rgba(40,30,20,0.7)] backdrop-blur sm:left-6 sm:right-auto sm:max-w-[19rem]">
-              <div>
-                <p className="text-[0.6rem] uppercase tracking-[0.2em] text-muted-foreground">
-                  The signature
-                </p>
-                <p className="mt-1 font-display text-lg leading-tight">
-                  {heroProduct.name}
-                </p>
-                <p className="text-xs text-muted-foreground">
-                  From {formatPrice(heroProduct.price)}
-                </p>
+                <div className="col-span-2 flex flex-col gap-3 sm:gap-4">
+                  <div className="relative min-h-0 flex-1 overflow-hidden rounded-md bg-sand">
+                    <Image
+                      src={jewelleryImage("bangleWrist")}
+                      alt="Gold-plated bangles stacked on the wrist"
+                      fill
+                      priority
+                      sizes="(max-width: 1024px) 40vw, 20vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="relative min-h-0 flex-1 overflow-hidden rounded-md bg-sand">
+                    <Image
+                      src={jewelleryImage("necklaceMarket")}
+                      alt="Handcrafted gold-tone necklaces from the studio collection"
+                      fill
+                      sizes="(max-width: 1024px) 40vw, 20vw"
+                      className="object-cover"
+                    />
+                  </div>
+                </div>
               </div>
-              <Link
-                href={`/product/${heroProduct.slug}`}
-                aria-label={`View ${heroProduct.name}`}
-                className="flex size-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:border-gold hover:bg-gold hover:text-white"
-              >
-                <ArrowUpRight className="size-4" />
-              </Link>
+
+              <div className="absolute -bottom-5 left-4 right-4 flex items-center justify-between gap-4 rounded-md border border-border/70 bg-background/95 p-4 shadow-[0_24px_60px_-38px_rgba(40,30,20,0.7)] backdrop-blur sm:left-6 sm:right-auto sm:max-w-[19rem]">
+                <div>
+                  <p className="text-[0.6rem] uppercase tracking-[0.2em] text-muted-foreground">
+                    The signature
+                  </p>
+                  <p className="mt-1 font-display text-lg leading-tight">
+                    {heroProduct.name}
+                  </p>
+                  <p className="text-xs text-muted-foreground">
+                    From {formatPrice(heroProduct.price)}
+                  </p>
+                </div>
+                <Link
+                  href={`/product/${heroProduct.slug}`}
+                  aria-label={`View ${heroProduct.name}`}
+                  className="flex size-10 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:border-gold hover:bg-gold hover:text-white"
+                >
+                  <ArrowUpRight className="size-4" />
+                </Link>
+              </div>
             </div>
 
             <p className="mt-9 hidden justify-end pr-1 text-[0.6rem] uppercase tracking-[0.28em] text-muted-foreground sm:flex">
