@@ -6,7 +6,7 @@ import { imageCredits } from "@/lib/image-credits";
 export const metadata: Metadata = {
   title: "Image credits",
   description:
-    "Attribution and licensing for the photographs of traditional Indian jewellery used on the Aahana demo site.",
+    "Attribution and licensing for the artificial, fashion and traditional Indian jewellery photographs used on the Aahana demo site.",
 };
 
 export default function CreditsPage() {
@@ -17,10 +17,11 @@ export default function CreditsPage() {
         Image credits
       </h1>
       <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-        The photographs on this site are of traditional Indian jewellery and are
-        reproduced from Wikimedia Commons. Each image is used under the licence
-        shown below. CC0 images are in the public domain; CC BY and CC BY-SA
-        images are used with attribution to their authors.
+        The photographs on this site show traditional, fashion and artificial
+        Indian jewellery and are reproduced from Wikimedia Commons and the
+        WordPress Photo Directory. Each image is used under the licence shown
+        below. CC0 images are in the public domain; CC BY and CC BY-SA images
+        are used with attribution to their authors.
       </p>
 
       <ul className="mt-10 divide-y divide-border border-y border-border">

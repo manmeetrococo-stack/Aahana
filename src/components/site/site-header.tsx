@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { Menu, Search, ShoppingBag, ArrowRight } from "lucide-react";
+import { motion, useScroll, useSpring } from "framer-motion";
 
 import { useCart } from "@/components/cart/cart-provider";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
@@ -48,6 +49,12 @@ export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
+  const { scrollYProgress } = useScroll();
+  const progress = useSpring(scrollYProgress, {
+    stiffness: 120,
+    damping: 30,
+    restDelta: 0.001,
+  });
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -190,6 +197,11 @@ export function SiteHeader() {
             </Link>
           </div>
         </div>
+        <motion.div
+          aria-hidden="true"
+          style={{ scaleX: progress }}
+          className="absolute inset-x-0 bottom-0 h-0.5 origin-left bg-gold"
+        />
       </header>
 
       <Dialog open={searchOpen} onOpenChange={setSearchOpen}>

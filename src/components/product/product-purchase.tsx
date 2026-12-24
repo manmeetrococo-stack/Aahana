@@ -13,6 +13,7 @@ import {
   Truck,
 } from "lucide-react";
 import { toast } from "sonner";
+import { motion } from "framer-motion";
 
 import { useCart } from "@/components/cart/cart-provider";
 import { formatPrice, shippingThreshold, type Product } from "@/lib/products";
@@ -42,7 +43,11 @@ export function ProductPurchase({ product }: { product: Product }) {
 
   return (
     <>
-    <div>
+    <motion.div
+      initial={{ opacity: 0, y: 18 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+    >
       <p className="text-[0.65rem] uppercase tracking-[0.24em] text-gold">
         {product.category}
       </p>
@@ -143,9 +148,10 @@ export function ProductPurchase({ product }: { product: Product }) {
         </div>
       </div>
 
-      <button
+      <motion.button
         type="button"
         onClick={handleAdd}
+        whileTap={{ scale: 0.985 }}
         className={cn(
           "mt-7 flex h-13 min-h-12 w-full items-center justify-center gap-2 rounded-sm px-6 text-[0.72rem] font-semibold uppercase tracking-[0.2em] transition-colors",
           added
@@ -163,7 +169,7 @@ export function ProductPurchase({ product }: { product: Product }) {
             Add to bag — {formatPrice(total)}
           </>
         )}
-      </button>
+      </motion.button>
 
       <p className="mt-3 flex items-center justify-center gap-1.5 text-[0.68rem] text-muted-foreground">
         <LockKeyhole className="size-3.5 text-gold" strokeWidth={1.6} />
@@ -184,11 +190,14 @@ export function ProductPurchase({ product }: { product: Product }) {
           <span>6-month plating warranty</span>
         </li>
       </ul>
-    </div>
+    </motion.div>
 
-    <div
+    <motion.div
       role="region"
       aria-label="Quick add to bag"
+      initial={{ y: 90 }}
+      animate={{ y: 0 }}
+      transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
       className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-background/95 px-4 pb-[calc(0.65rem+env(safe-area-inset-bottom))] pt-3 shadow-[0_-12px_40px_-30px_rgba(40,30,20,0.7)] backdrop-blur-md lg:hidden"
     >
       <div className="mx-auto flex w-full max-w-3xl items-center gap-3">
@@ -201,9 +210,10 @@ export function ProductPurchase({ product }: { product: Product }) {
             {formatPrice(total)}
           </p>
         </div>
-        <button
+        <motion.button
           type="button"
           onClick={handleAdd}
+          whileTap={{ scale: 0.96 }}
           className={cn(
             "flex h-11 shrink-0 items-center justify-center gap-2 rounded-sm px-5 text-[0.68rem] font-semibold uppercase tracking-[0.16em] transition-colors",
             added ? "bg-emerald-700 text-white" : "bg-primary text-primary-foreground"
@@ -217,9 +227,9 @@ export function ProductPurchase({ product }: { product: Product }) {
           ) : (
             "Add to bag"
           )}
-        </button>
+        </motion.button>
       </div>
-    </div>
+    </motion.div>
     </>
   );
 }

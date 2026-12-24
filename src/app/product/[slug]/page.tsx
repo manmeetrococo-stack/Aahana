@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/accordion";
 import { ProductCard } from "@/components/product-card";
 import { ProductGallery } from "@/components/product/product-gallery";
+import { Reveal } from "@/components/motion/reveal";
 import { ProductPurchase } from "@/components/product/product-purchase";
 import {
   formatPrice,
@@ -86,13 +87,13 @@ export default async function ProductPage({ params }: PageProps) {
         </nav>
 
         <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-16">
-          <div className="lg:sticky lg:top-28 lg:self-start">
+          <Reveal className="lg:sticky lg:top-28 lg:self-start">
             <ProductGallery product={product} />
-          </div>
+          </Reveal>
           <ProductPurchase product={product} />
         </div>
 
-        <div className="mt-16 grid gap-8 border-t border-border pt-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16 lg:pt-14">
+        <Reveal className="mt-16 grid gap-8 border-t border-border pt-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16 lg:pt-14">
           <div className="max-w-sm">
             <p className="eyebrow">The details</p>
             <h2 className="mt-3 font-display text-3xl font-light leading-tight sm:text-4xl">
@@ -176,11 +177,11 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionContent>
             </AccordionItem>
           </Accordion>
-        </div>
+        </Reveal>
       </section>
 
       <section className="relative mt-4 overflow-hidden border-y border-border bg-sand/50">
-        <div className="mx-auto grid w-full max-w-7xl items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-16">
+        <Reveal className="mx-auto grid w-full max-w-7xl items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-16">
           <div className="relative aspect-[16/10] overflow-hidden rounded-md">
             <Image
               src={product.gallery[1]?.src ?? product.image}
@@ -200,7 +201,7 @@ export default async function ProductPage({ params }: PageProps) {
               The Aahana studio · Jaipur
             </p>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-4 pb-28 pt-16 sm:px-6 lg:px-8 lg:pb-20 lg:pt-20">
@@ -219,8 +220,10 @@ export default async function ProductPage({ params }: PageProps) {
           </Link>
         </div>
         <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
-          {related.map((item) => (
-            <ProductCard key={item.slug} product={item} />
+          {related.map((item, index) => (
+            <Reveal key={item.slug} delay={(index % 4) * 0.05}>
+              <ProductCard product={item} />
+            </Reveal>
           ))}
         </div>
       </section>

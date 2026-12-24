@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
 
 import type { Product, ProductImage } from "@/lib/products";
@@ -21,6 +22,7 @@ export function ProductGallery({ product }: { product: Product }) {
 
   const [active, setActive] = useState(0);
   const [zoomOpen, setZoomOpen] = useState(false);
+  const reduceMotion = useReducedMotion();
   const touchStart = useRef<number | null>(null);
 
   const go = useCallback(
@@ -71,17 +73,27 @@ export function ProductGallery({ product }: { product: Product }) {
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
       >
-        <div className="relative aspect-[4/5]">
-          <Image
-            key={current.src}
-            src={current.src}
-            alt={current.alt}
-            fill
-            priority={active === 0}
-            sizes="(max-width: 1024px) 100vw, 45vw"
-            quality={90}
-            className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
-          />
+        <div className="relative aspect-[4/5] overflow-hidden">
+          <AnimatePresence initial={false} mode="sync">
+            <motion.div
+              key={current.src}
+              initial={reduceMotion ? false : { opacity: 0, scale: 1.03 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={reduceMotion ? { opacity: 0 } : { opacity: 0, scale: 1.01 }}
+              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+              className="absolute inset-0"
+            >
+              <Image
+                src={current.src}
+                alt={current.alt}
+                fill
+                priority={active === 0}
+                sizes="(max-width: 1024px) 100vw, 45vw"
+                quality={90}
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.035]"
+              />
+            </motion.div>
+          </AnimatePresence>
         </div>
 
         <button
@@ -127,9 +139,15 @@ export function ProductGallery({ product }: { product: Product }) {
           </>
         )}
 
-        <span className="pointer-events-none absolute bottom-4 left-4 rounded-full bg-background/85 px-3 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-foreground shadow-sm backdrop-blur">
+        <motion.span
+          key={current.label}
+          initial={reduceMotion ? false : { opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.3 }}
+          className="pointer-events-none absolute bottom-4 left-4 rounded-full bg-background/85 px-3 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.16em] text-foreground shadow-sm backdrop-blur"
+        >
           {current.label}
-        </span>
+        </motion.span>
       </div>
 
       {count > 1 && (
@@ -143,7 +161,7 @@ export function ProductGallery({ product }: { product: Product }) {
                 onClick={() => setActive(index)}
                 aria-label={`Show image ${index + 1} of ${count}: ${image.label}`}
                 aria-pressed={isActive}
-                className="group/thumb text-left"
+                className="group/thumb text-left transition-transform duration-200 active:scale-95"
               >
                 <span
                   className={cn(

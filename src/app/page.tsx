@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
+import { Reveal } from "@/components/motion/reveal";
 import { NewsletterForm } from "@/components/site/newsletter-form";
 import {
   categories,
@@ -74,7 +75,7 @@ export default function HomePage() {
     <>
       <section className="relative overflow-hidden border-b border-border bg-gradient-to-b from-sand/70 via-background to-background">
         <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-4 pb-14 pt-12 sm:px-6 lg:min-h-[640px] lg:grid-cols-[1.02fr_1fr] lg:gap-16 lg:px-8 lg:py-20">
-          <div className="animate-rise max-w-xl">
+          <Reveal className="max-w-xl">
             <div className="flex items-center gap-3">
               <span className="h-px w-10 bg-gold" />
               <p className="eyebrow">Artificial jewellery · Jaipur studio</p>
@@ -119,9 +120,9 @@ export default function HomePage() {
                 6-month warranty
               </li>
             </ul>
-          </div>
+          </Reveal>
 
-          <div className="relative animate-rise [animation-delay:120ms]">
+          <Reveal className="relative" delay={0.12}>
             <div className="relative overflow-hidden rounded-md bg-sand">
               <div className="relative aspect-[4/5] sm:aspect-square lg:aspect-[4/5]">
                 <Image
@@ -160,7 +161,7 @@ export default function HomePage() {
             <p className="mt-9 hidden justify-end pr-1 text-[0.6rem] uppercase tracking-[0.28em] text-muted-foreground sm:flex">
               Studio no. 01 — Jaipur
             </p>
-          </div>
+          </Reveal>
         </div>
       </section>
 
@@ -200,9 +201,9 @@ export default function HomePage() {
         </div>
 
         <div className="mt-10 grid grid-cols-2 gap-4 sm:gap-5 lg:grid-cols-4">
-          {categories.map((category) => (
+          {categories.map((category, index) => (
+            <Reveal key={category.id} delay={index * 0.06}>
             <Link
-              key={category.id}
               href={`/shop?category=${category.id}`}
               className="group relative block overflow-hidden rounded-md bg-sand"
             >
@@ -229,6 +230,7 @@ export default function HomePage() {
                 </span>
               </div>
             </Link>
+            </Reveal>
           ))}
         </div>
       </section>
@@ -252,15 +254,17 @@ export default function HomePage() {
           </div>
 
           <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
-            {featured.map((product) => (
-              <ProductCard key={product.slug} product={product} />
+            {featured.map((product, index) => (
+              <Reveal key={product.slug} delay={index * 0.05}>
+                <ProductCard product={product} />
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+        <Reveal className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="relative">
             <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]">
               <Image
@@ -280,7 +284,7 @@ export default function HomePage() {
           </div>
 
           <div className="max-w-xl">
-            <p className="eyebrow">Inside the haveli</p>
+            <p className="eyebrow">Inside the studio</p>
             <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
               Designed and finished by hand in Jaipur
             </h2>
@@ -321,7 +325,7 @@ export default function HomePage() {
               <ArrowRight className="size-4" />
             </Link>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <section className="relative overflow-hidden">
@@ -336,7 +340,7 @@ export default function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/55 to-ink/20" />
           <div className="absolute inset-0">
             <div className="mx-auto flex h-full w-full max-w-7xl items-center px-4 sm:px-6 lg:px-8">
-              <div className="max-w-md text-background">
+              <Reveal className="max-w-md text-background">
                 <p className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-gold-soft">
                   The festive edit
                 </p>
@@ -355,14 +359,14 @@ export default function HomePage() {
                   Discover the edit
                   <ArrowRight className="size-4" />
                 </Link>
-              </div>
+              </Reveal>
             </div>
           </div>
         </div>
       </section>
 
       <section className="bg-ink text-background">
-        <div className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8 lg:py-24">
+        <Reveal className="mx-auto grid w-full max-w-7xl gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-16 lg:px-8 lg:py-24">
           <div>
             <p className="text-[0.7rem] font-medium uppercase tracking-[0.28em] text-gold-soft">
               The Aahana letter
@@ -378,7 +382,7 @@ export default function HomePage() {
           <div className="lg:justify-self-end">
             <NewsletterForm tone="dark" />
           </div>
-        </div>
+        </Reveal>
       </section>
     </>
   );

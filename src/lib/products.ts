@@ -49,7 +49,7 @@ export const jewelleryImages = {
   earringsJhumka:
     "https://upload.wikimedia.org/wikipedia/commons/3/3a/Golden_jhumka_earrings.jpg",
   earringsChandbali:
-    "https://upload.wikimedia.org/wikipedia/commons/9/92/Chandbali_earrings.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chandbali_Earrings.jpg/960px-Chandbali_Earrings.jpg",
   earringsKemp:
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kemp_chandbali_earrings.jpg/1280px-Kemp_chandbali_earrings.jpg",
   earringsIndian:
@@ -80,6 +80,28 @@ export const jewelleryImages = {
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg/1280px-Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg",
   bridalGold:
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg/1280px-Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
+  earringsButterfly:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Butterfly_Jhumka_Earrings.jpg/960px-Butterfly_Jhumka_Earrings.jpg",
+  earringsRingJhumka:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ring-Type_Jhumka_Earrings.jpg/960px-Ring-Type_Jhumka_Earrings.jpg",
+  earringsBlack:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Black_Jhumka_Earrings.jpg/960px-Black_Jhumka_Earrings.jpg",
+  earringsMarket:
+    "https://pd.w.org/2025/10/71468eb73fe3b7a59.80745187-1536x2048.jpg",
+  banglesGold:
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Golden_Plated_Bangle_remind_PS.jpg",
+  banglesColor:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bangels.jpg/960px-Bangels.jpg",
+  banglesBangalore:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bangalore_bangles.jpg/960px-Bangalore_bangles.jpg",
+  bangleWrist:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bangle_on_the_wrist.jpg/960px-Bangle_on_the_wrist.jpg",
+  necklaceMarket:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ethnic_Necklaces_-_Saturday_Haat_-_Sonajhuri_-_Birbhum_2014-06-28_5277.JPG/960px-Ethnic_Necklaces_-_Saturday_Haat_-_Sonajhuri_-_Birbhum_2014-06-28_5277.JPG",
+  necklaceWedding:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Jewelry_for_Indian_Wedding.jpg/960px-Jewelry_for_Indian_Wedding.jpg",
+  necklaceBazaar:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/An_array_of_jewellery_being_sold_at_Rishikesh.jpg/960px-An_array_of_jewellery_being_sold_at_Rishikesh.jpg",
 } as const;
 
 export type JewelleryImageKey = keyof typeof jewelleryImages;
@@ -107,19 +129,19 @@ export const categories: Category[] = [
     id: "necklaces",
     name: "Necklaces",
     description: "Kundan sets, mangalsutra and layered chains.",
-    image: jewelleryImage("necklaceKundan"),
+    image: jewelleryImage("necklaceWedding"),
   },
   {
     id: "earrings",
     name: "Earrings",
     description: "Jhumkas, chandbalis and lightweight everyday studs.",
-    image: jewelleryImage("earringsJhumka"),
+    image: jewelleryImage("earringsButterfly"),
   },
   {
     id: "bracelets",
     name: "Bracelets",
     description: "Tennis bracelets, woven bangles and charm bracelets.",
-    image: jewelleryImage("bangles916"),
+    image: jewelleryImage("banglesGold"),
   },
 ];
 
@@ -240,11 +262,11 @@ export const products: Product[] = [
       "45cm chain with 2cm extender",
     ],
     materials: "Gold-plated brass · Kundan · American diamond",
-    image: jewelleryImage("necklaceKundan"),
+    image: jewelleryImage("necklaceWedding"),
     gallery: [
       galleryImage("necklaceKundan", "Front", "Lakshmi Kundan Pendant Set — front view"),
-      galleryImage("necklaceHansli", "Alternate view", "Lakshmi Kundan Pendant Set — the kundan setting"),
-      galleryImage("templeJewellery", "Setting detail", "Lakshmi Kundan Pendant Set — the polki-style stones and enamel reverse"),
+      galleryImage("necklaceWedding", "Alternate view", "Lakshmi Kundan Pendant Set — the kundan setting"),
+      galleryImage("necklaceMarket", "Styling detail", "Lakshmi Kundan Pendant Set — layered with other pieces"),
       galleryImage("bridePortrait", "Styled", "Lakshmi Kundan Pendant Set — worn for a wedding"),
     ],
     badge: "Bestseller",
@@ -267,8 +289,8 @@ export const products: Product[] = [
     image: jewelleryImage("necklaceHansli"),
     gallery: [
       galleryImage("necklaceHansli", "Front", "Moti Pearl Drop Necklace — front view"),
-      galleryImage("necklaceTraditional", "Alternate view", "Moti Pearl Drop Necklace — the pearl drop"),
-      galleryImage("meenakari", "Detail", "Moti Pearl Drop Necklace — the crystal cap"),
+      galleryImage("necklaceBazaar", "Alternate view", "Moti Pearl Drop Necklace — the pearl drop"),
+      galleryImage("necklaceMarket", "Styling detail", "Moti Pearl Drop Necklace — the gold-tone chain"),
       galleryImage("brideHappy", "Styled", "Moti Pearl Drop Necklace — worn on the neck"),
     ],
     featured: true,
@@ -290,8 +312,8 @@ export const products: Product[] = [
     image: jewelleryImage("templeJewellery"),
     gallery: [
       galleryImage("templeJewellery", "Front", "Sanjh Temple Necklace — front view"),
-      galleryImage("necklaceTraditional", "Alternate view", "Sanjh Temple Necklace — the chased motifs"),
-      galleryImage("necklaceKundan", "Detail", "Sanjh Temple Necklace — the antique matte finish"),
+      galleryImage("necklaceMarket", "Alternate view", "Sanjh Temple Necklace — the chased motifs"),
+      galleryImage("necklaceWedding", "Styling detail", "Sanjh Temple Necklace — the antique finish"),
       galleryImage("bridePortrait", "Styled", "Sanjh Temple Necklace — layered for a festive look"),
     ],
     badge: "New",
@@ -315,31 +337,31 @@ export const products: Product[] = [
     gallery: [
       galleryImage("mangalsutraDiamond", "Front", "Aaina Mangalsutra — front view"),
       galleryImage("mangalsutraClassic", "Alternate view", "Aaina Mangalsutra — the black bead strand"),
+      galleryImage("necklaceBazaar", "Styling detail", "Aaina Mangalsutra — worn with other chains"),
       galleryImage("brideHappy", "Styled", "Aaina Mangalsutra — worn on the neck"),
-      galleryImage("meenakari", "Detail", "Aaina Mangalsutra — the centre crystal"),
     ],
     badge: "Bestseller",
   },
   {
     slug: "moti-pearl-stud-earrings",
-    name: "Moti Pearl Stud Earrings",
+    name: "Moti Pearl Jhumka Earrings",
     category: "earrings",
     price: 499,
     description:
-      "Perfectly round faux pearls set on slim gold-tone posts. The everyday stud, done properly — and the pair we reach for most.",
+      "A pair of gold-tone jhumkas scattered with faux pearls, finished with delicate bells that catch the light. Traditional enough for a wedding, light enough for every day.",
     details: [
-      "18k gold-plated brass posts",
-      "8mm lustrous faux pearls",
-      "Secure butterfly backs",
-      "Skin-safe, nickel-free",
+      "18k gold-plated brass",
+      "Faux pearl detailing with tiny hanging bells",
+      "22mm dome, lightweight for long wear",
+      "Secure push-back closure",
     ],
     materials: "18k gold-plated brass · Faux pearl",
-    image: jewelleryImage("earringsIndian"),
+    image: jewelleryImage("earringsButterfly"),
     gallery: [
-      galleryImage("earringsIndian", "Front", "Moti Pearl Stud Earrings — front view"),
-      galleryImage("earringsJhumka", "Alternate view", "Moti Pearl Stud Earrings — the pearl posts"),
-      galleryImage("earringsKemp", "Detail", "Moti Pearl Stud Earrings — the gold-tone setting"),
-      galleryImage("brideHappy", "Styled", "Moti Pearl Stud Earrings — worn as a pair"),
+      galleryImage("earringsButterfly", "Front", "Moti Pearl Jhumka Earrings — front view"),
+      galleryImage("earringsRingJhumka", "Alternate view", "Moti Pearl Jhumka Earrings — the pearl jhumka detail"),
+      galleryImage("earringsMarket", "Styled", "Moti Pearl Jhumka Earrings — shown with other jhumkas"),
+      galleryImage("earringsKemp", "Detail", "Moti Pearl Jhumka Earrings — the gold-tone setting"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -362,9 +384,9 @@ export const products: Product[] = [
     image: jewelleryImage("earringsChandbali"),
     gallery: [
       galleryImage("earringsChandbali", "Front", "Chandbali Crystal Drops — front view"),
-      galleryImage("earringsKemp", "Alternate view", "Chandbali Crystal Drops — the crescent drops"),
-      galleryImage("earringsIndian", "Detail", "Chandbali Crystal Drops — the graduated stones"),
-      galleryImage("bridePortrait", "Styled", "Chandbali Crystal Drops — worn for the evening"),
+      galleryImage("earringsBlack", "Alternate view", "Chandbali Crystal Drops — the crescent drops"),
+      galleryImage("earringsMarket", "Styled", "Chandbali Crystal Drops — shown with other earrings"),
+      galleryImage("earringsKemp", "Detail", "Chandbali Crystal Drops — the crystal stones"),
     ],
     featured: true,
   },
@@ -382,12 +404,12 @@ export const products: Product[] = [
       "Hinged snap closure",
     ],
     materials: "22k gold-plated brass · Meenakari enamel",
-    image: jewelleryImage("earringsJhumka"),
+    image: jewelleryImage("earringsRingJhumka"),
     gallery: [
-      galleryImage("earringsJhumka", "Front", "Meenakari Jhumka Earrings — front view"),
-      galleryImage("earringsKemp", "Alternate view", "Meenakari Jhumka Earrings — the bell dome"),
-      galleryImage("earringsIndian", "Detail", "Meenakari Jhumka Earrings — the tiny hanging bells"),
-      galleryImage("brideHappy", "Styled", "Meenakari Jhumka Earrings — worn for a wedding"),
+      galleryImage("earringsRingJhumka", "Front", "Meenakari Jhumka Earrings — front view"),
+      galleryImage("earringsBlack", "Alternate view", "Meenakari Jhumka Earrings — the bell dome"),
+      galleryImage("earringsMarket", "Styled", "Meenakari Jhumka Earrings — shown with other jhumkas"),
+      galleryImage("earringsButterfly", "Detail", "Meenakari Jhumka Earrings — the tiny hanging bells"),
     ],
     badge: "New",
     featured: true,
@@ -434,7 +456,7 @@ export const products: Product[] = [
       galleryImage("braceletMet23", "Front", "Naya Crystal Tennis Bracelet — front view"),
       galleryImage("braceletMet27", "Alternate view", "Naya Crystal Tennis Bracelet — the crystal line"),
       galleryImage("braceletMughal", "Detail", "Naya Crystal Tennis Bracelet — the secure clasp"),
-      galleryImage("bridalGold", "Styled", "Naya Crystal Tennis Bracelet — worn on the wrist"),
+      galleryImage("bangleWrist", "Styled", "Naya Crystal Tennis Bracelet — worn on the wrist"),
     ],
     featured: true,
   },
@@ -452,12 +474,12 @@ export const products: Product[] = [
       "Anti-tarnish coating",
     ],
     materials: "18k gold-plated brass",
-    image: jewelleryImage("bangles916"),
+    image: jewelleryImage("banglesGold"),
     gallery: [
-      galleryImage("bangles916", "Front", "Gota Woven Gold Bangle — front view"),
-      galleryImage("kadaSapphire", "Alternate view", "Gota Woven Gold Bangle — the woven strands"),
-      galleryImage("braceletMughal", "Detail", "Gota Woven Gold Bangle — the open adjustable fit"),
-      galleryImage("bridalGold", "Styled", "Gota Woven Gold Bangle — stacked for a wedding"),
+      galleryImage("banglesGold", "Front", "Gota Woven Gold Bangle — front view"),
+      galleryImage("banglesColor", "Alternate view", "Gota Woven Gold Bangle — the woven strands"),
+      galleryImage("bangleWrist", "Styled", "Gota Woven Gold Bangle — stacked on the wrist"),
+      galleryImage("banglesBangalore", "Detail", "Gota Woven Gold Bangle — the open adjustable fit"),
     ],
     badge: "New",
   },
@@ -478,9 +500,9 @@ export const products: Product[] = [
     image: jewelleryImage("braceletMet27"),
     gallery: [
       galleryImage("braceletMet27", "Front", "Nazar Charm Bracelet — front view"),
-      galleryImage("braceletMet23", "Alternate view", "Nazar Charm Bracelet — the fine cable chain"),
-      galleryImage("kadaSapphire", "Detail", "Nazar Charm Bracelet — the engraved nazar charm"),
-      galleryImage("bridalGold", "Styled", "Nazar Charm Bracelet — worn on the wrist"),
+      galleryImage("bangleWrist", "Alternate view", "Nazar Charm Bracelet — the fine cable chain"),
+      galleryImage("banglesColor", "Detail", "Nazar Charm Bracelet — the engraved nazar charm"),
+      galleryImage("banglesGold", "Styled", "Nazar Charm Bracelet — worn on the wrist"),
     ],
   },
 ];

@@ -10,6 +10,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { jewelleryImage } from "@/lib/products";
+import { Reveal } from "@/components/motion/reveal";
 
 export const metadata: Metadata = {
   title: "Our story",
@@ -45,7 +46,7 @@ export default function AboutPage() {
     <>
       <section className="border-b border-border bg-gradient-to-b from-sand/60 to-background">
         <div className="mx-auto grid w-full max-w-7xl items-center gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-16 lg:px-8 lg:py-20">
-          <div className="max-w-lg">
+          <Reveal className="max-w-lg">
             <p className="eyebrow">Our story</p>
             <h1 className="mt-4 font-display text-5xl font-light leading-[0.98] sm:text-6xl">
               Jewellery for the life you actually live.
@@ -68,9 +69,12 @@ export default function AboutPage() {
               Explore the collection
               <ArrowRight className="size-4" />
             </Link>
-          </div>
+          </Reveal>
 
-          <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]">
+          <Reveal
+            className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]"
+            delay={0.1}
+          >
             <Image
               src={jewelleryImage("brideHappy")}
               alt="A happy Indian bride wearing traditional kundan bridal jewellery"
@@ -79,7 +83,7 @@ export default function AboutPage() {
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
             />
-          </div>
+          </Reveal>
         </div>
       </section>
 
@@ -134,7 +138,7 @@ export default function AboutPage() {
 
           <div className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
             {principles.map((principle, index) => (
-              <div key={principle.title} className="border-t border-border pt-5">
+              <Reveal key={principle.title} delay={index * 0.06} className="border-t border-border pt-5">
                 <div className="flex items-center justify-between">
                   <principle.icon className="size-5 text-gold" strokeWidth={1.4} />
                   <span className="font-display text-sm text-muted-foreground">
@@ -147,14 +151,14 @@ export default function AboutPage() {
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {principle.text}
                 </p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>
       </section>
 
       <section id="care" className="mx-auto w-full max-w-7xl scroll-mt-28 px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
-        <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        <Reveal className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <div className="max-w-sm">
             <p className="eyebrow">Care guide</p>
             <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
@@ -232,7 +236,7 @@ export default function AboutPage() {
               </AccordionContent>
             </AccordionItem>
           </Accordion>
-        </div>
+        </Reveal>
       </section>
 
       <section className="bg-ink text-background">

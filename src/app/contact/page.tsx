@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { ContactForm } from "@/components/contact/contact-form";
+import { Reveal } from "@/components/motion/reveal";
 import { formatPrice, shippingThreshold } from "@/lib/products";
 import {
   Accordion,
@@ -43,7 +44,7 @@ export default function ContactPage() {
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+        <Reveal className="grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
           <div>
             <h2 className="font-display text-2xl font-light">Reach us directly</h2>
             <ul className="mt-5 space-y-5 text-sm">
@@ -134,7 +135,7 @@ export default function ContactPage() {
           </div>
 
           <ContactForm />
-        </div>
+        </Reveal>
       </section>
 
       <section id="shipping" className="scroll-mt-28 border-y border-border bg-sand/40">
@@ -147,29 +148,35 @@ export default function ContactPage() {
           </div>
 
           <div className="mt-8 grid gap-6 sm:grid-cols-3">
-            <div className="rounded-md border border-border bg-background p-5">
+            <Reveal className="rounded-md border border-border bg-background p-5">
               <h3 className="font-display text-xl">Delivery</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 Free shipping across India on orders over{" "}
                 {formatPrice(shippingThreshold)}. In-stock pieces leave our Jaipur
                 studio within 24–48 hours and arrive in 3–6 working days.
               </p>
-            </div>
-            <div className="rounded-md border border-border bg-background p-5">
+            </Reveal>
+            <Reveal
+              delay={0.08}
+              className="rounded-md border border-border bg-background p-5"
+            >
               <h3 className="font-display text-xl">Returns</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 7 days from delivery, unworn and in original packaging. Pierced
                 earrings and engraved pieces are final sale. We cover return
                 shipping across India on faulty pieces.
               </p>
-            </div>
-            <div className="rounded-md border border-border bg-background p-5">
+            </Reveal>
+            <Reveal
+              delay={0.16}
+              className="rounded-md border border-border bg-background p-5"
+            >
               <h3 className="font-display text-xl">GST & billing</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 All prices include GST. A GST invoice is issued with every order.
                 International orders may attract local duties payable on delivery.
               </p>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>

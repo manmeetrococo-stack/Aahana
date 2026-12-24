@@ -17,7 +17,7 @@ export function ProductCard({
   return (
     <Link
       href={`/product/${product.slug}`}
-      className={cn("group block", className)}
+      className={cn("group block transition-transform duration-500 ease-out hover:-translate-y-1 active:scale-[0.99]", className)}
       aria-label={`${product.name}, ${formatPrice(product.price)}`}
     >
       <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand">
