@@ -287,7 +287,7 @@ export function CheckoutForm() {
             Next, a secure UPI or card payment link will arrive at {order.email}
             within a few minutes, along with your GST invoice. Your pieces are
             reserved once payment clears, and we&apos;ll email tracking as soon as
-            they leave the Jaipur atelier.
+            they leave our Jaipur studio.
           </p>
         </div>
 
@@ -303,7 +303,7 @@ export function CheckoutForm() {
             href="/contact"
             className="inline-flex h-12 items-center justify-center gap-2 rounded-sm border border-border px-7 text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-foreground transition-colors hover:border-gold hover:text-gold"
           >
-            Contact the atelier
+            Contact the studio
           </Link>
         </div>
       </div>
@@ -679,11 +679,11 @@ export function CheckoutForm() {
           <ul className="mt-5 space-y-2 border-t border-border pt-4 text-xs text-muted-foreground">
             <li className="flex items-center gap-2">
               <Check className="size-3.5 text-gold" strokeWidth={2} />
-              Certificate of authenticity and GST invoice included
+              Care card and GST invoice included
             </li>
             <li className="flex items-center gap-2">
               <Check className="size-3.5 text-gold" strokeWidth={2} />
-              30-day returns on unworn pieces
+              7-day returns on unworn pieces
             </li>
             <li className="flex items-center gap-2">
               <Check className="size-3.5 text-gold" strokeWidth={2} />

@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/accordion";
 import { ProductCard } from "@/components/product-card";
 import { ProductGallery } from "@/components/product/product-gallery";
+import { Reveal } from "@/components/motion/reveal";
 import { ProductPurchase } from "@/components/product/product-purchase";
 import {
   formatPrice,
@@ -86,28 +87,28 @@ export default async function ProductPage({ params }: PageProps) {
         </nav>
 
         <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-16">
-          <div className="lg:sticky lg:top-28 lg:self-start">
+          <Reveal className="lg:sticky lg:top-28 lg:self-start">
             <ProductGallery product={product} />
-          </div>
+          </Reveal>
           <ProductPurchase product={product} />
         </div>
 
-        <div className="mt-16 grid gap-8 border-t border-border pt-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16 lg:pt-14">
+        <Reveal className="mt-16 grid gap-8 border-t border-border pt-10 lg:grid-cols-[1fr_1.4fr] lg:gap-16 lg:pt-14">
           <div className="max-w-sm">
             <p className="eyebrow">The details</p>
             <h2 className="mt-3 font-display text-3xl font-light leading-tight sm:text-4xl">
-              Made to be examined
+              Made to be worn
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              Every Aahana piece arrives in a silk potli pouch with a care card,
-              certificate of authenticity and GST invoice. Questions before you
-              buy? Our Jaipur team replies within one working day.
+              Every Aahana piece arrives in a reusable pouch with a care card and
+              GST invoice. Questions before you buy? Our Jaipur studio replies
+              within one working day.
             </p>
             <Link
               href="/contact"
               className="mt-5 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-foreground transition-colors hover:text-gold"
             >
-              Ask the atelier
+              Ask the studio
             </Link>
           </div>
 
@@ -134,10 +135,10 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Made from {product.materials}. Store separately
-                  in the pouch provided, keep away from perfume and chlorine,
-                  and clean gently with the soft cloth included. Complimentary
-                  lifetime cleaning and repairs are included with every piece.
+                  Made from {product.materials}. Store separately in the pouch
+                  provided, keep away from perfume, water and chlorine, and wipe
+                  gently with the soft cloth included. Every piece is covered by
+                  a 6-month plating warranty.
                 </p>
               </AccordionContent>
             </AccordionItem>
@@ -148,11 +149,12 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Complimentary insured shipping across India on orders over{" "}
-                  {formatPrice(shippingThreshold)}. In-stock pieces leave the
-                  Jaipur atelier in 1–3 working days. Made-to-order pieces take up
-                  to three weeks. Returns are accepted within 30 days in original
-                  condition; engraved pieces are final sale.
+                  Complimentary shipping across India on orders over{" "}
+                  {formatPrice(shippingThreshold)}. In-stock pieces leave our
+                  Jaipur studio within 24–48 hours and arrive in 3–6 working days.
+                  Returns are accepted within 7 days of delivery in original,
+                  unworn condition; pierced earrings and engraved pieces are
+                  final sale.
                 </p>
               </AccordionContent>
             </AccordionItem>
@@ -163,9 +165,10 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Rings are sized in Indian numbers. If you are between sizes, choose
-                  the larger size — resizing is complimentary within the first
-                  year. Bracelets are adjustable unless marked otherwise.{" "}
+                  Most of our rings are adjustable free-size and fit Indian sizes
+                  12–16. Where a size is offered, choose the larger one if you are
+                  between sizes. Bracelets and chains have extenders unless marked
+                  otherwise.{" "}
                   <Link href="/contact#sizes" className="underline underline-offset-2 hover:text-foreground">
                     Read the size guide
                   </Link>
@@ -174,14 +177,14 @@ export default async function ProductPage({ params }: PageProps) {
               </AccordionContent>
             </AccordionItem>
           </Accordion>
-        </div>
+        </Reveal>
       </section>
 
       <section className="relative mt-4 overflow-hidden border-y border-border bg-sand/50">
-        <div className="mx-auto grid w-full max-w-7xl items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-16">
+        <Reveal className="mx-auto grid w-full max-w-7xl items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:py-16">
           <div className="relative aspect-[16/10] overflow-hidden rounded-md">
             <Image
-              src={product.gallery[1] ?? product.image}
+              src={product.gallery[1]?.src ?? product.image}
               alt={`${product.name} in detail`}
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -189,16 +192,16 @@ export default async function ProductPage({ params }: PageProps) {
             />
           </div>
           <div className="max-w-md">
-            <p className="eyebrow">From the atelier</p>
+            <p className="eyebrow">From the studio</p>
             <p className="mt-4 font-display text-2xl font-light leading-snug text-foreground sm:text-3xl">
-              “We choose the stone first, then draw the setting around it. No
-              two pieces leave the bench identical.”
+              “We sketch, cast, plate and set every stone by hand. Each piece is
+              checked one at a time before it leaves the studio.”
             </p>
             <p className="mt-5 text-xs uppercase tracking-[0.2em] text-muted-foreground">
-              The Aahana bench · Jaipur
+              The Aahana studio · Jaipur
             </p>
           </div>
-        </div>
+        </Reveal>
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-4 pb-28 pt-16 sm:px-6 lg:px-8 lg:pb-20 lg:pt-20">
@@ -217,8 +220,10 @@ export default async function ProductPage({ params }: PageProps) {
           </Link>
         </div>
         <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-4">
-          {related.map((item) => (
-            <ProductCard key={item.slug} product={item} />
+          {related.map((item, index) => (
+            <Reveal key={item.slug} delay={(index % 4) * 0.05}>
+              <ProductCard product={item} />
+            </Reveal>
           ))}
         </div>
       </section>

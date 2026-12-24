@@ -27,34 +27,33 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Aahana — Fine Jewellery",
+    default: "Aahana — Artificial Jewellery",
     template: "%s · Aahana",
   },
   description:
-    "Handcrafted Indian fine jewellery in BIS-hallmarked gold, kundan, polki and responsibly sourced stones. Rings, mangalsutra, jhumkas and bangles, made slowly in Jaipur.",
+    "Shop gold-plated Indian artificial jewellery — kundan sets, American diamond rings, mangalsutra, jhumkas and bangles. Skin-safe, nickel-free and made for every day in Jaipur.",
   keywords: [
-    "fine jewellery",
-    "gold rings",
-    "diamond necklaces",
-    "pearl earrings",
-    "BIS-hallmarked gold",
-    "kundan jewellery",
+    "artificial jewellery",
+    "gold plated jewellery",
+    "American diamond rings",
+    "kundan necklace",
     "mangalsutra",
     "jhumka earrings",
+    "fashion jewellery online",
     "Aahana Jaipur",
   ],
   openGraph: {
-    title: "Aahana — Fine Jewellery",
+    title: "Aahana — Artificial Jewellery",
     description:
-      "Handcrafted Indian fine jewellery in BIS-hallmarked gold, kundan and responsibly sourced stones.",
+      "Gold-plated Indian artificial jewellery — kundan, American diamonds and everyday sparkle, made in Jaipur.",
     type: "website",
     siteName: "Aahana",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aahana — Fine Jewellery",
+    title: "Aahana — Artificial Jewellery",
     description:
-      "Handcrafted Indian fine jewellery in BIS-hallmarked gold, kundan and responsibly sourced stones.",
+      "Gold-plated Indian artificial jewellery — kundan, American diamonds and everyday sparkle, made in Jaipur.",
   },
   robots: { index: true, follow: true },
 };

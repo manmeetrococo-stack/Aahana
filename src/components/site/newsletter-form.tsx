@@ -42,7 +42,7 @@ export function NewsletterForm({ tone = "dark" }: { tone?: "dark" | "light" }) {
       setMessage("You're on the list. Look out for our next letter.");
       setEmail("");
       toast.success("Welcome to Aahana", {
-        description: "You're on the list for new pieces and atelier stories.",
+        description: "You're on the list for new pieces and studio stories.",
       });
     } catch {
       setStatus("error");

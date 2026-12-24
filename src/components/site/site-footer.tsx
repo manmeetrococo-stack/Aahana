@@ -13,7 +13,7 @@ const columns = [
     ],
   },
   {
-    title: "Atelier",
+    title: "Studio",
     links: [
       { href: "/about", label: "Our story" },
       { href: "/about#craft", label: "Craft & materials" },
@@ -47,11 +47,11 @@ export function SiteFooter() {
               AAHANA
             </Link>
             <p className="mt-5 font-display text-xl leading-snug text-foreground/90">
-              Indian fine jewellery, made slowly and worn for generations.
+              Everyday artificial jewellery, made to be layered and loved.
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Handcrafted in our Jaipur haveli with BIS-hallmarked gold,
-              kundan, polki and responsibly sourced stones.
+              Designed and finished in our Jaipur studio in gold-plated brass,
+              kundan and American diamonds.
             </p>
 
             <div className="mt-7 space-y-3 text-sm text-muted-foreground">
@@ -111,12 +111,12 @@ export function SiteFooter() {
 
         <div className="mt-14 flex flex-col gap-6 border-t border-border pt-7 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} Aahana Atelier. All rights reserved.
+            © {new Date().getFullYear()} Aahana Studio. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <span className="flex items-center gap-2 text-xs font-medium text-muted-foreground">
               <LockKeyhole className="size-3.5 text-gold" strokeWidth={1.6} />
-              BIS-hallmarked · GST invoice · Secure checkout
+              Nickel-free · GST invoice · Secure checkout
             </span>
             <div className="flex items-center gap-2">
               {["UPI", "RuPay", "Visa", "Mastercard"].map((method) => (

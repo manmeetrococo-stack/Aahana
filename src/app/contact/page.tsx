@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
 import { ContactForm } from "@/components/contact/contact-form";
+import { Reveal } from "@/components/motion/reveal";
 import { formatPrice, shippingThreshold } from "@/lib/products";
 import {
   Accordion,
@@ -13,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Contact the Aahana atelier about an order, sizing, repairs or a private appointment in Jaipur.",
+    "Contact the Aahana studio about an order, sizing, repairs or a private appointment in Jaipur.",
 };
 
 const ringSizes = [
@@ -32,18 +33,18 @@ export default function ContactPage() {
           <div className="max-w-xl">
             <p className="eyebrow">Contact</p>
             <h1 className="mt-3 font-display text-5xl font-light leading-[1.02] sm:text-6xl">
-              Talk to the atelier
+              Talk to the studio
             </h1>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Questions about a piece, a resizing, or a repair? A real person in
-              Jaipur reads every message and replies within one working day.
+              Questions about a piece, your size, or an exchange? A real person
+              in Jaipur reads every message and replies within one working day.
             </p>
           </div>
         </div>
       </section>
 
       <section className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
+        <Reveal className="grid gap-10 lg:grid-cols-[1fr_1.35fr] lg:gap-16">
           <div>
             <h2 className="font-display text-2xl font-light">Reach us directly</h2>
             <ul className="mt-5 space-y-5 text-sm">
@@ -85,7 +86,7 @@ export default function ContactPage() {
                 </span>
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-muted-foreground">
-                    Atelier
+                    Studio
                   </p>
                   <p className="mt-1 font-medium text-foreground">
                     17 Haveli Marg, Civil Lines
@@ -126,7 +127,7 @@ export default function ContactPage() {
                 Visiting in person
               </p>
               <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
-                The atelier is open by appointment so we can give you our full
+                The studio is open by appointment so we can give you our full
                 attention. Choose “Private appointment” in the form and we&apos;ll
                 suggest a time.
               </p>
@@ -134,7 +135,7 @@ export default function ContactPage() {
           </div>
 
           <ContactForm />
-        </div>
+        </Reveal>
       </section>
 
       <section id="shipping" className="scroll-mt-28 border-y border-border bg-sand/40">
@@ -147,30 +148,35 @@ export default function ContactPage() {
           </div>
 
           <div className="mt-8 grid gap-6 sm:grid-cols-3">
-            <div className="rounded-md border border-border bg-background p-5">
+            <Reveal className="rounded-md border border-border bg-background p-5">
               <h3 className="font-display text-xl">Delivery</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Complimentary insured shipping across India on orders over{" "}
-                {formatPrice(shippingThreshold)}. In-stock pieces leave the Jaipur
-                atelier in 1–3 working days; made-to-order pieces take up to three
-                weeks.
+                Free shipping across India on orders over{" "}
+                {formatPrice(shippingThreshold)}. In-stock pieces leave our Jaipur
+                studio within 24–48 hours and arrive in 3–6 working days.
               </p>
-            </div>
-            <div className="rounded-md border border-border bg-background p-5">
+            </Reveal>
+            <Reveal
+              delay={0.08}
+              className="rounded-md border border-border bg-background p-5"
+            >
               <h3 className="font-display text-xl">Returns</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                30 days from delivery, unworn and in original packaging. Engraved
-                and bespoke pieces are final sale. We cover return shipping across
-                India on faulty pieces.
+                7 days from delivery, unworn and in original packaging. Pierced
+                earrings and engraved pieces are final sale. We cover return
+                shipping across India on faulty pieces.
               </p>
-            </div>
-            <div className="rounded-md border border-border bg-background p-5">
+            </Reveal>
+            <Reveal
+              delay={0.16}
+              className="rounded-md border border-border bg-background p-5"
+            >
               <h3 className="font-display text-xl">GST & billing</h3>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 All prices include GST. A GST invoice is issued with every order.
                 International orders may attract local duties payable on delivery.
               </p>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -185,8 +191,8 @@ export default function ContactPage() {
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
               Measure the inside diameter of a ring that already fits, or wrap a
               strip of paper around your finger and divide the length by 3.14.
-              Between sizes? Choose the larger — resizing is complimentary in the
-              first year.
+              Between sizes? Choose the larger — most of our rings are adjustable
+              free-size.
             </p>
           </div>
 
@@ -236,7 +242,7 @@ export default function ContactPage() {
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   Email us within two hours and we will amend it if it has not
                   entered production. After that, changes to made-to-order pieces
-                  may not be possible, but you can return an unworn piece within 30
+                  may not be possible, but you can return an unworn piece within 7
                   days.
                 </p>
               </AccordionContent>
@@ -247,9 +253,9 @@ export default function ContactPage() {
               </AccordionTrigger>
               <AccordionContent>
                 <p className="text-sm leading-relaxed text-muted-foreground">
-                  Yes — hand engraving is complimentary on signet rings and
-                  pendants. Add a note at checkout or ask us before ordering. Allow
-                  an extra 5–7 days for engraved pieces.
+                  Yes — engraving is available on signet rings and pendants. Add a
+                  note at checkout or ask us before ordering. Allow an extra 2–3
+                  days for engraved pieces.
                 </p>
               </AccordionContent>
             </AccordionItem>

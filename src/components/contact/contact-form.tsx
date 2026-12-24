@@ -101,7 +101,7 @@ export function ContactForm() {
       setErrors({});
       setStatus("success");
       toast.success("Message sent", {
-        description: "Our atelier will reply within one working day.",
+        description: "Our studio will reply within one working day.",
       });
     } catch {
       setBanner("Check your connection and try again.");
@@ -126,7 +126,7 @@ export function ContactForm() {
         >
           <CheckCircle2 className="mt-0.5 size-4 shrink-0" />
           <p>
-            Your message is with the atelier. We&apos;ll reply to you within one
+            Your message is with the studio. We&apos;ll reply to you within one
             working day.
           </p>
         </div>

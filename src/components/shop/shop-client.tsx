@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import { SlidersHorizontal, X } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
+import { Reveal } from "@/components/motion/reveal";
 import { categories, products, type CategoryId } from "@/lib/products";
 import { cn } from "@/lib/utils";
 
@@ -177,11 +178,9 @@ export function ShopClient({
         ) : (
           <div className="mt-6 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 md:grid-cols-3 lg:grid-cols-4">
             {filtered.map((product, index) => (
-              <ProductCard
-                key={product.slug}
-                product={product}
-                priority={index < 4}
-              />
+              <Reveal key={product.slug} delay={(index % 4) * 0.05}>
+                <ProductCard product={product} priority={index < 4} />
+              </Reveal>
             ))}
           </div>
         )}

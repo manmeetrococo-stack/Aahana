@@ -7,6 +7,12 @@ export type Category = {
   image: string;
 };
 
+export type ProductImage = {
+  src: string;
+  label: string;
+  alt: string;
+};
+
 export type Product = {
   slug: string;
   name: string;
@@ -17,7 +23,7 @@ export type Product = {
   details: string[];
   materials: string;
   image: string;
-  gallery: string[];
+  gallery: ProductImage[];
   badge?: "New" | "Bestseller" | "Limited";
   featured?: boolean;
   sizes?: string[];
@@ -43,7 +49,7 @@ export const jewelleryImages = {
   earringsJhumka:
     "https://upload.wikimedia.org/wikipedia/commons/3/3a/Golden_jhumka_earrings.jpg",
   earringsChandbali:
-    "https://upload.wikimedia.org/wikipedia/commons/9/92/Chandbali_earrings.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Chandbali_Earrings.jpg/960px-Chandbali_Earrings.jpg",
   earringsKemp:
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kemp_chandbali_earrings.jpg/1280px-Kemp_chandbali_earrings.jpg",
   earringsIndian:
@@ -74,6 +80,50 @@ export const jewelleryImages = {
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg/1280px-Happy_bride_with_Indian_bridal_jewellery_IMG_3589.jpg",
   bridalGold:
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg/1280px-Bridal_gold_jewellery_in_Bangladeshi_wedding.jpg",
+  earringsButterfly:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Butterfly_Jhumka_Earrings.jpg/960px-Butterfly_Jhumka_Earrings.jpg",
+  earringsRingJhumka:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ring-Type_Jhumka_Earrings.jpg/960px-Ring-Type_Jhumka_Earrings.jpg",
+  earringsBlack:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Black_Jhumka_Earrings.jpg/960px-Black_Jhumka_Earrings.jpg",
+  earringsMarket:
+    "https://pd.w.org/2025/10/71468eb73fe3b7a59.80745187-1536x2048.jpg",
+  banglesGold:
+    "https://upload.wikimedia.org/wikipedia/commons/b/b0/Golden_Plated_Bangle_remind_PS.jpg",
+  banglesColor:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Bangels.jpg/960px-Bangels.jpg",
+  banglesBangalore:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Bangalore_bangles.jpg/960px-Bangalore_bangles.jpg",
+  bangleWrist:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Bangle_on_the_wrist.jpg/960px-Bangle_on_the_wrist.jpg",
+  necklaceMarket:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Ethnic_Necklaces_-_Saturday_Haat_-_Sonajhuri_-_Birbhum_2014-06-28_5277.JPG/960px-Ethnic_Necklaces_-_Saturday_Haat_-_Sonajhuri_-_Birbhum_2014-06-28_5277.JPG",
+  necklaceWedding:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Jewelry_for_Indian_Wedding.jpg/960px-Jewelry_for_Indian_Wedding.jpg",
+  necklaceBazaar:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/An_array_of_jewellery_being_sold_at_Rishikesh.jpg/960px-An_array_of_jewellery_being_sold_at_Rishikesh.jpg",
+  modelRingHands:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Happy_Rainbow_Love_Hand_With_Costume_Jewelry_free_creative_commons_%284001180062%29.jpg/1280px-Happy_Rainbow_Love_Hand_With_Costume_Jewelry_free_creative_commons_%284001180062%29.jpg",
+  modelRingWoman:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ring_becomes_a_fashion_accessory.jpg/1280px-Ring_becomes_a_fashion_accessory.jpg",
+  modelMehndiHands:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Mehndi_hands.jpg/1280px-Mehndi_hands.jpg",
+  modelRingMarried:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/A_married_woman_with_a_ring_on_finger.jpg/1280px-A_married_woman_with_a_ring_on_finger.jpg",
+  modelBrideRajput:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Rajput_bride.jpg/1280px-Rajput_bride.jpg",
+  modelBrideNamaskaram:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Bride_offering_her_respects_to_God_through_a_traditional_gesture_known_as_Namaskaram_%2801%29-1.jpg/1280px-Bride_offering_her_respects_to_God_through_a_traditional_gesture_known_as_Namaskaram_%2801%29-1.jpg",
+  modelScarfBangles:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Woman_with_a_scarf_and_bangles%2C_Rajasthan_%286358519671%29.jpg/1280px-Woman_with_a_scarf_and_bangles%2C_Rajasthan_%286358519671%29.jpg",
+  modelKangan:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kangan_-_the_Ceremonial_bangle.jpg/1280px-Kangan_-_the_Ceremonial_bangle.jpg",
+  modelDancerPratibha:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bharatanatyam_dance_perforamance_by_pratibha_kini.jpg/1280px-Bharatanatyam_dance_perforamance_by_pratibha_kini.jpg",
+  modelDancerAmrutha:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Bharatanatyam_dancer_amrutha_naresh_rao_1.jpg/1280px-Bharatanatyam_dancer_amrutha_naresh_rao_1.jpg",
+  modelDancerMunnar:
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bharatanatyam_dancer_munnar.jpg/1280px-Bharatanatyam_dancer_munnar.jpg",
 } as const;
 
 export type JewelleryImageKey = keyof typeof jewelleryImages;
@@ -82,30 +132,38 @@ export function jewelleryImage(key: JewelleryImageKey): string {
   return jewelleryImages[key];
 }
 
+function galleryImage(
+  key: JewelleryImageKey,
+  label: string,
+  alt: string
+): ProductImage {
+  return { src: jewelleryImages[key], label, alt };
+}
+
 export const categories: Category[] = [
   {
     id: "rings",
     name: "Rings",
-    description: "Solitaires, kundan bands and signets set by hand.",
+    description: "Adjustable AD rings, kundan bands and signets for every day.",
     image: jewelleryImage("ringDiamond"),
   },
   {
     id: "necklaces",
     name: "Necklaces",
-    description: "Mangalsutra, temple chains and pendants to layer.",
-    image: jewelleryImage("necklaceKundan"),
+    description: "Kundan sets, mangalsutra and layered chains.",
+    image: jewelleryImage("necklaceWedding"),
   },
   {
     id: "earrings",
     name: "Earrings",
-    description: "Jhumkas, chandbali and quiet everyday studs.",
-    image: jewelleryImage("earringsJhumka"),
+    description: "Jhumkas, chandbalis and lightweight everyday studs.",
+    image: jewelleryImage("earringsButterfly"),
   },
   {
     id: "bracelets",
     name: "Bracelets",
-    description: "Tennis lines, gold bangles and charm bracelets.",
-    image: jewelleryImage("bangles916"),
+    description: "Tennis bracelets, woven bangles and charm bracelets.",
+    image: jewelleryImage("banglesGold"),
   },
 ];
 
@@ -114,24 +172,26 @@ const ringSizes = ["8", "10", "12", "14", "16"];
 export const products: Product[] = [
   {
     slug: "meera-solitaire-halo-ring",
-    name: "Meera Solitaire Halo Ring",
+    name: "Meera Halo Solitaire Ring",
     category: "rings",
-    price: 124000,
-    compareAt: 138000,
+    price: 1299,
+    compareAt: 1799,
     description:
-      "A brilliant-cut solitaire framed by a halo of pavé diamonds, set in 18k gold. The band is tapered by hand so it sits close to the finger — our most requested engagement ring.",
+      "A sparkling American diamond solitaire framed by a pavé halo, finished in 18k gold plating. The adjustable band sits comfortably all day — our most-loved cocktail ring.",
     details: [
-      "18k hallmarked yellow gold",
-      "0.65ct lab-grown centre stone, G colour, VS clarity",
-      "1.6mm tapered band",
-      "Hand-finished in our Jaipur atelier",
+      "18k gold-plated brass with anti-tarnish coating",
+      "6mm American diamond centre with pavé halo",
+      "Adjustable free-size band (Indian 12–16)",
+      "Skin-safe, nickel-free alloy",
     ],
-    materials: "18k hallmarked gold · Lab-grown diamond",
-    image: jewelleryImage("ringDiamond"),
+    materials: "18k gold-plated brass · American diamond",
+    image: jewelleryImage("modelRingHands"),
     gallery: [
-      jewelleryImage("ringDiamond"),
-      jewelleryImage("ringMughal"),
-      jewelleryImage("ringRuby"),
+      galleryImage("modelRingHands", "On model", "Meera Halo Solitaire Ring — worn on the hand"),
+      galleryImage("ringDiamond", "Front", "Meera Halo Solitaire Ring — front view"),
+      galleryImage("ringRuby", "Stone detail", "Meera Halo Solitaire Ring — the halo and centre stone"),
+      galleryImage("ringMughal", "Alternate view", "Meera Halo Solitaire Ring — the adjustable band"),
+      galleryImage("jewelryDesigning", "At the studio", "Meera Halo Solitaire Ring — being finished by hand"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -139,46 +199,51 @@ export const products: Product[] = [
   },
   {
     slug: "ananya-diamond-band",
-    name: "Ananya Diamond Band",
+    name: "Ananya Crystal Band",
     category: "rings",
-    price: 74500,
+    price: 899,
     description:
-      "A slender eternity band scattered with star-set diamonds, designed to stack with wedding bangles or be worn alone. Each stone is chosen for its fire before setting.",
+      "A slender eternity-style band set with a line of star-set American diamonds in a bright rhodium finish. Stack it with your favourites or wear it alone.",
     details: [
-      "18k hallmarked white gold",
-      "0.42ct total diamond weight",
-      "2mm band, star-set stones",
+      "Rhodium-plated brass, tarnish resistant",
+      "0.42ct look with star-set American diamonds",
+      "Slim 2mm comfort-fit band",
       "Available in five Indian sizes",
     ],
-    materials: "18k hallmarked white gold · Lab-grown diamond",
-    image: jewelleryImage("ringMughal"),
+    materials: "Rhodium-plated brass · American diamond",
+    image: jewelleryImage("modelRingWoman"),
     gallery: [
-      jewelleryImage("ringMughal"),
-      jewelleryImage("ringDiamond"),
-      jewelleryImage("ringRuby"),
+      galleryImage("modelRingWoman", "On model", "Ananya Crystal Band — worn on the hand"),
+      galleryImage("ringMughal", "Front", "Ananya Crystal Band — front view"),
+      galleryImage("ringDiamond", "Stone detail", "Ananya Crystal Band — the crystal line"),
+      galleryImage("ringRuby", "Alternate view", "Ananya Crystal Band — the slim band profile"),
+      galleryImage("meenakari", "Hand finish", "Ananya Crystal Band — the hand-finished setting"),
     ],
     featured: true,
     sizes: ringSizes,
   },
   {
     slug: "gulabi-sapphire-ring",
-    name: "Gulabi Sapphire Ring",
+    name: "Gulabi Pink Stone Ring",
     category: "rings",
-    price: 168000,
+    price: 1199,
+    compareAt: 1499,
     description:
-      "A cushion-cut pink sapphire held by four sculpted claws, with a hidden diamond set into the gallery. Made to order in our Jaipur atelier.",
+      "A cushion-cut pink cubic zirconia held by four sculpted claws in warm gold plating. Made for the days you want a little colour on your hand.",
     details: [
-      "18k hallmarked yellow gold",
-      "1.1ct lab-grown pink sapphire",
-      "Hidden 0.03ct diamond in the gallery",
-      "Made to order in 3 weeks",
+      "18k gold-plated brass",
+      "8mm pink cubic zirconia centre",
+      "Four-claw setting with crystal collar",
+      "Adjustable free-size band",
     ],
-    materials: "18k hallmarked gold · Lab-grown sapphire",
-    image: jewelleryImage("ringRuby"),
+    materials: "18k gold-plated brass · Cubic zirconia",
+    image: jewelleryImage("modelMehndiHands"),
     gallery: [
-      jewelleryImage("ringRuby"),
-      jewelleryImage("ringDiamond"),
-      jewelleryImage("ringMughal"),
+      galleryImage("modelMehndiHands", "On model", "Gulabi Pink Stone Ring — worn on the hand"),
+      galleryImage("ringRuby", "Front", "Gulabi Pink Stone Ring — front view"),
+      galleryImage("ringDiamond", "Stone detail", "Gulabi Pink Stone Ring — the cushion-cut pink stone"),
+      galleryImage("ringMughal", "Alternate view", "Gulabi Pink Stone Ring — the sculpted claws"),
+      galleryImage("jewelryDesigning", "At the studio", "Gulabi Pink Stone Ring — being set by hand"),
     ],
     badge: "Limited",
     featured: true,
@@ -186,44 +251,50 @@ export const products: Product[] = [
   },
   {
     slug: "rani-signet-ring",
-    name: "Rani Signet Ring",
+    name: "Rani Engraved Signet Ring",
     category: "rings",
-    price: 38500,
+    price: 699,
     description:
-      "A softly domed signet with a hand-engraved lotus border. Substantial enough to wear every day, refined enough for a wedding or a festival.",
+      "A softly domed signet with a hand-engraved lotus border, plated in rich antique gold. Substantial enough for every day, festive enough for a wedding.",
     details: [
-      "22k BIS-hallmarked gold",
+      "22k gold-plated brass, antique finish",
       "Hand-engraved lotus border",
-      "12mm face, comfort-fit band",
-      "Complimentary engraving available",
+      "12mm face with comfort-fit band",
+      "Adjustable free-size band",
     ],
-    materials: "22k BIS-hallmarked gold",
-    image: jewelleryImage("ringRuby"),
+    materials: "22k gold-plated brass",
+    image: jewelleryImage("modelRingMarried"),
     gallery: [
-      jewelleryImage("ringRuby"),
-      jewelleryImage("ringMughal"),
+      galleryImage("modelRingMarried", "On model", "Rani Engraved Signet Ring — worn on the hand"),
+      galleryImage("ringRuby", "Front", "Rani Engraved Signet Ring — front view"),
+      galleryImage("ringMughal", "Alternate view", "Rani Engraved Signet Ring — the domed face"),
+      galleryImage("ringDiamond", "Detail", "Rani Engraved Signet Ring — the engraved lotus border"),
+      galleryImage("meenakari", "Hand engraving", "Rani Engraved Signet Ring — the hand-engraved border"),
     ],
     sizes: ringSizes,
   },
   {
     slug: "lakshmi-kundan-pendant",
-    name: "Lakshmi Kundan Pendant",
+    name: "Lakshmi Kundan Pendant Set",
     category: "necklaces",
-    price: 62000,
+    price: 1499,
+    compareAt: 1899,
     description:
-      "A kundan-set pendant of Lakshmi, worked in uncut polki diamonds and finished with meenakari enamel on the reverse. Suspended from a fine hand-drawn gold chain.",
+      "A kundan-style pendant of Lakshmi worked with uncut-look stones and finished with meenakari enamel on the reverse, suspended from a fine gold-tone chain.",
     details: [
-      "22k BIS-hallmarked gold",
-      "Uncut polki diamonds, kundan setting",
-      "Hand-painted meenakari on the reverse",
+      "22k gold-plated brass",
+      "Kundan setting with American diamond polki-look stones",
+      "Meenakari enamel on the reverse",
       "45cm chain with 2cm extender",
     ],
-    materials: "22k hallmarked gold · Polki diamond · Enamel",
-    image: jewelleryImage("necklaceKundan"),
+    materials: "Gold-plated brass · Kundan · American diamond",
+    image: jewelleryImage("bridePortrait"),
     gallery: [
-      jewelleryImage("necklaceKundan"),
-      jewelleryImage("necklaceHansli"),
-      jewelleryImage("templeJewellery"),
+      galleryImage("bridePortrait", "On model", "Lakshmi Kundan Pendant Set — worn with a bridal look"),
+      galleryImage("necklaceKundan", "Front", "Lakshmi Kundan Pendant Set — front view"),
+      galleryImage("necklaceWedding", "Alternate view", "Lakshmi Kundan Pendant Set — the kundan setting"),
+      galleryImage("necklaceMarket", "Styling detail", "Lakshmi Kundan Pendant Set — layered with other pieces"),
+      galleryImage("bridePortrait", "Styled", "Lakshmi Kundan Pendant Set — worn for a wedding"),
     ],
     badge: "Bestseller",
     featured: true,
@@ -232,41 +303,47 @@ export const products: Product[] = [
     slug: "moti-pearl-drop-necklace",
     name: "Moti Pearl Drop Necklace",
     category: "necklaces",
-    price: 48500,
+    price: 999,
     description:
-      "A hand-matched freshwater pearl suspended from a fine gold chain, with a hand-set diamond cap. Pearls are chosen one by one for lustre and shape.",
+      "A luminous faux pearl suspended from a fine gold-tone chain with a sparkling crystal cap. The easiest way to dress up a simple neckline.",
     details: [
-      "18k hallmarked yellow gold",
-      "9mm freshwater pearl",
-      "0.05ct diamond cap",
-      "42cm chain",
+      "18k gold-plated brass chain",
+      "9mm lustrous faux pearl drop",
+      "Crystal-set cap",
+      "42cm chain with extender",
     ],
-    materials: "18k hallmarked gold · Freshwater pearl",
-    image: jewelleryImage("necklaceHansli"),
+    materials: "18k gold-plated brass · Faux pearl",
+    image: jewelleryImage("brideHappy"),
     gallery: [
-      jewelleryImage("necklaceHansli"),
-      jewelleryImage("necklaceTraditional"),
+      galleryImage("brideHappy", "On model", "Moti Pearl Drop Necklace — worn on the neck"),
+      galleryImage("necklaceHansli", "Front", "Moti Pearl Drop Necklace — front view"),
+      galleryImage("necklaceBazaar", "Alternate view", "Moti Pearl Drop Necklace — the pearl drop"),
+      galleryImage("necklaceMarket", "Styling detail", "Moti Pearl Drop Necklace — the gold-tone chain"),
+      galleryImage("brideHappy", "Styled", "Moti Pearl Drop Necklace — worn on the neck"),
     ],
     featured: true,
   },
   {
     slug: "sanjh-temple-chain",
-    name: "Sanjh Temple Chain",
+    name: "Sanjh Temple Necklace",
     category: "necklaces",
-    price: 32000,
+    price: 1299,
     description:
-      "An antique-finish temple chain with hand-chased motifs and a soft matte patina. Wear it solo, or layer it with the Lakshmi pendant for a festive look.",
+      "An antique-finish temple necklace with hand-chased motifs and a soft matte patina. Wear it solo or layer it with a kundan pendant for the festive season.",
     details: [
-      "22k BIS-hallmarked gold",
+      "22k gold-plated brass",
       "Hand-chased temple motifs",
-      "Antique matte finish",
+      "Antique matte finish with anti-tarnish coat",
       "50cm length with adjustable clasp",
     ],
-    materials: "22k BIS-hallmarked gold",
-    image: jewelleryImage("templeJewellery"),
+    materials: "22k gold-plated brass · Antique finish",
+    image: jewelleryImage("modelBrideNamaskaram"),
     gallery: [
-      jewelleryImage("templeJewellery"),
-      jewelleryImage("necklaceTraditional"),
+      galleryImage("modelBrideNamaskaram", "On model", "Sanjh Temple Necklace — worn with a traditional look"),
+      galleryImage("templeJewellery", "Front", "Sanjh Temple Necklace — front view"),
+      galleryImage("necklaceMarket", "Alternate view", "Sanjh Temple Necklace — the chased motifs"),
+      galleryImage("necklaceWedding", "Styling detail", "Sanjh Temple Necklace — the antique finish"),
+      galleryImage("bridePortrait", "Styled", "Sanjh Temple Necklace — layered for a festive look"),
     ],
     badge: "New",
   },
@@ -274,149 +351,170 @@ export const products: Product[] = [
     slug: "aaina-mangalsutra",
     name: "Aaina Mangalsutra",
     category: "necklaces",
-    price: 56000,
+    price: 799,
+    compareAt: 999,
     description:
-      "A modern mangalsutra: a fine gold chain with black beads and a single diamond at the centre. Light enough for every day, meaningful enough for the day itself.",
+      "A modern mangalsutra: a fine gold-tone chain with hand-strung black beads and a single crystal at the centre. Light enough for every day, meaningful for the day itself.",
     details: [
-      "18k hallmarked yellow gold",
-      "0.12ct lab-grown diamond",
+      "18k gold-plated alloy chain",
+      "Crystal centre stone",
       "Hand-strung black beads",
       "48cm chain with 2cm extender",
     ],
-    materials: "18k hallmarked gold · Lab-grown diamond",
-    image: jewelleryImage("mangalsutraDiamond"),
+    materials: "18k gold-plated alloy · American diamond",
+    image: jewelleryImage("bridalGold"),
     gallery: [
-      jewelleryImage("mangalsutraDiamond"),
-      jewelleryImage("mangalsutraClassic"),
+      galleryImage("bridalGold", "On model", "Aaina Mangalsutra — worn with a bridal look"),
+      galleryImage("mangalsutraDiamond", "Front", "Aaina Mangalsutra — front view"),
+      galleryImage("mangalsutraClassic", "Alternate view", "Aaina Mangalsutra — the black bead strand"),
+      galleryImage("necklaceBazaar", "Styling detail", "Aaina Mangalsutra — worn with other chains"),
+      galleryImage("brideHappy", "Styled", "Aaina Mangalsutra — worn on the neck"),
     ],
     badge: "Bestseller",
   },
   {
     slug: "moti-pearl-stud-earrings",
-    name: "Moti Pearl Stud Earrings",
+    name: "Moti Pearl Jhumka Earrings",
     category: "earrings",
-    price: 26000,
+    price: 499,
     description:
-      "Perfectly round freshwater pearls set on slim gold posts. The everyday stud, made properly — and the pair we reach for most.",
+      "A pair of gold-tone jhumkas scattered with faux pearls, finished with delicate bells that catch the light. Traditional enough for a wedding, light enough for every day.",
     details: [
-      "18k hallmarked yellow gold",
-      "8mm freshwater pearls",
-      "Butterfly backs",
-      "Sold as a pair",
+      "18k gold-plated brass",
+      "Faux pearl detailing with tiny hanging bells",
+      "22mm dome, lightweight for long wear",
+      "Secure push-back closure",
     ],
-    materials: "18k hallmarked gold · Freshwater pearl",
-    image: jewelleryImage("earringsIndian"),
+    materials: "18k gold-plated brass · Faux pearl",
+    image: jewelleryImage("modelBrideRajput"),
     gallery: [
-      jewelleryImage("earringsIndian"),
-      jewelleryImage("earringsJhumka"),
+      galleryImage("modelBrideRajput", "On model", "Moti Pearl Jhumka Earrings — worn with a traditional look"),
+      galleryImage("earringsButterfly", "Front", "Moti Pearl Jhumka Earrings — front view"),
+      galleryImage("earringsRingJhumka", "Alternate view", "Moti Pearl Jhumka Earrings — the pearl jhumka detail"),
+      galleryImage("earringsMarket", "Styled", "Moti Pearl Jhumka Earrings — shown with other jhumkas"),
+      galleryImage("earringsKemp", "Detail", "Moti Pearl Jhumka Earrings — the gold-tone setting"),
     ],
     badge: "Bestseller",
     featured: true,
   },
   {
     slug: "chandbali-diamond-drops",
-    name: "Chandbali Diamond Drops",
+    name: "Chandbali Crystal Drops",
     category: "earrings",
-    price: 98000,
+    price: 1099,
+    compareAt: 1399,
     description:
-      "A crescent chandbali with graduated stones falling in a soft line from a hidden hinge, moving with you. An evening earring that never feels heavy.",
+      "A crescent chandbali with graduated crystals falling in a soft line from a hidden hinge, moving with you. An evening earring that never feels heavy.",
     details: [
-      "18k hallmarked white gold",
-      "0.75ct total diamond weight",
-      "42mm drop",
+      "Rhodium-plated brass",
+      "Crystal stones with American diamond accents",
+      "42mm lightweight drop",
       "Post and butterfly fitting",
     ],
-    materials: "18k hallmarked white gold · Lab-grown diamond",
-    image: jewelleryImage("earringsChandbali"),
+    materials: "Rhodium-plated brass · American diamond",
+    image: jewelleryImage("modelDancerAmrutha"),
     gallery: [
-      jewelleryImage("earringsChandbali"),
-      jewelleryImage("earringsKemp"),
+      galleryImage("modelDancerAmrutha", "On model", "Chandbali Crystal Drops — worn by a classical dancer"),
+      galleryImage("earringsChandbali", "Front", "Chandbali Crystal Drops — front view"),
+      galleryImage("earringsBlack", "Alternate view", "Chandbali Crystal Drops — the crescent drops"),
+      galleryImage("earringsMarket", "Styled", "Chandbali Crystal Drops — shown with other earrings"),
+      galleryImage("earringsKemp", "Detail", "Chandbali Crystal Drops — the crystal stones"),
     ],
     featured: true,
   },
   {
     slug: "jhumka-earrings",
-    name: "Jhumka Earrings",
+    name: "Meenakari Jhumka Earrings",
     category: "earrings",
-    price: 22500,
+    price: 649,
     description:
-      "Handmade jhumkas with delicate gold bells that catch the light as you move. Lightweight enough for a long wedding, beautiful enough for everything else.",
+      "Hand-finished jhumkas with delicate gold-tone bells and a touch of meenakari enamel. Lightweight enough for a long wedding, pretty enough for everything else.",
     details: [
-      "22k BIS-hallmarked gold",
-      "22mm dome with tiny bells",
+      "22k gold-plated brass",
+      "22mm dome with tiny hanging bells",
+      "Meenakari enamel detailing",
       "Hinged snap closure",
-      "Sold as a pair",
     ],
-    materials: "22k BIS-hallmarked gold",
-    image: jewelleryImage("earringsJhumka"),
+    materials: "22k gold-plated brass · Meenakari enamel",
+    image: jewelleryImage("modelDancerPratibha"),
     gallery: [
-      jewelleryImage("earringsJhumka"),
-      jewelleryImage("earringsKemp"),
+      galleryImage("modelDancerPratibha", "On model", "Meenakari Jhumka Earrings — worn by a classical dancer"),
+      galleryImage("earringsRingJhumka", "Front", "Meenakari Jhumka Earrings — front view"),
+      galleryImage("earringsBlack", "Alternate view", "Meenakari Jhumka Earrings — the bell dome"),
+      galleryImage("earringsMarket", "Styled", "Meenakari Jhumka Earrings — shown with other jhumkas"),
+      galleryImage("earringsButterfly", "Detail", "Meenakari Jhumka Earrings — the tiny hanging bells"),
     ],
     badge: "New",
     featured: true,
   },
   {
     slug: "kiran-ear-cuff",
-    name: "Kiran Ear Cuff",
+    name: "Kiran Gold Ear Cuff",
     category: "earrings",
-    price: 16500,
+    price: 399,
     description:
       "A sculpted cuff that curves around the ear without a piercing. Wear it high on the helix for a quiet line of gold, or stack it with studs.",
     details: [
-      "18k hallmarked yellow gold",
-      "9mm opening, adjustable",
+      "18k gold-plated brass",
+      "9mm opening, adjustable fit",
       "No piercing required",
       "Sold singly",
     ],
-    materials: "18k hallmarked gold",
-    image: jewelleryImage("earringsKemp"),
+    materials: "18k gold-plated brass",
+    image: jewelleryImage("modelDancerMunnar"),
     gallery: [
-      jewelleryImage("earringsKemp"),
-      jewelleryImage("earringsIndian"),
+      galleryImage("modelDancerMunnar", "On model", "Kiran Gold Ear Cuff — worn by a classical dancer"),
+      galleryImage("earringsKemp", "Front", "Kiran Gold Ear Cuff — front view"),
+      galleryImage("earringsIndian", "Alternate view", "Kiran Gold Ear Cuff — the curved cuff"),
+      galleryImage("earringsJhumka", "Detail", "Kiran Gold Ear Cuff — the opening and fit"),
+      galleryImage("jewelryDesigning", "At the studio", "Kiran Gold Ear Cuff — being shaped by hand"),
     ],
   },
   {
     slug: "naya-tennis-bracelet",
-    name: "Naya Tennis Bracelet",
+    name: "Naya Crystal Tennis Bracelet",
     category: "bracelets",
-    price: 142000,
-    compareAt: 155000,
+    price: 1499,
+    compareAt: 1999,
     description:
-      "A continuous line of claw-set diamonds on a fluid gold frame. The clasp is integrated so the line stays unbroken around the wrist.",
+      "A continuous line of claw-set American diamonds on a fluid rhodium frame. The clasp is integrated so the sparkle stays unbroken around the wrist.",
     details: [
-      "18k hallmarked white gold",
-      "2.0ct total diamond weight",
+      "Rhodium-plated brass",
+      "2.0ct look with American diamond line",
       "17cm length, 3mm width",
-      "Double-lock box clasp",
+      "Secure double-lock clasp",
     ],
-    materials: "18k hallmarked white gold · Lab-grown diamond",
-    image: jewelleryImage("braceletMet23"),
+    materials: "Rhodium-plated brass · American diamond",
+    image: jewelleryImage("bangleWrist"),
     gallery: [
-      jewelleryImage("braceletMet23"),
-      jewelleryImage("braceletMet27"),
-      jewelleryImage("braceletMughal"),
+      galleryImage("bangleWrist", "On model", "Naya Crystal Tennis Bracelet — worn on the wrist"),
+      galleryImage("braceletMet23", "Front", "Naya Crystal Tennis Bracelet — front view"),
+      galleryImage("braceletMet27", "Alternate view", "Naya Crystal Tennis Bracelet — the crystal line"),
+      galleryImage("braceletMughal", "Detail", "Naya Crystal Tennis Bracelet — the secure clasp"),
     ],
     featured: true,
   },
   {
     slug: "gota-gold-bangle",
-    name: "Gota Gold Bangle",
+    name: "Gota Woven Gold Bangle",
     category: "bracelets",
-    price: 46000,
+    price: 749,
     description:
-      "Hand-woven gold strands form a supple bangle that adjusts to the wrist. A sculptural piece with no visible clasp — made to be worn in stacks.",
+      "Hand-woven gold-tone strands form a supple bangle that adjusts to the wrist. A sculptural piece with no visible clasp — made to be worn in stacks.",
     details: [
-      "18k gold vermeil on 925 sterling silver",
+      "18k gold-plated brass",
       "Open bangle, adjustable fit",
       "14mm width",
-      "Hand-woven in the Jaipur atelier",
+      "Anti-tarnish coating",
     ],
-    materials: "18k gold vermeil · 925 sterling silver",
-    image: jewelleryImage("bangles916"),
+    materials: "18k gold-plated brass",
+    image: jewelleryImage("modelKangan"),
     gallery: [
-      jewelleryImage("bangles916"),
-      jewelleryImage("kadaSapphire"),
+      galleryImage("modelKangan", "On model", "Gota Woven Gold Bangle — ceremonial bangle styling"),
+      galleryImage("banglesGold", "Front", "Gota Woven Gold Bangle — front view"),
+      galleryImage("banglesColor", "Alternate view", "Gota Woven Gold Bangle — the woven strands"),
+      galleryImage("bangleWrist", "Styled", "Gota Woven Gold Bangle — stacked on the wrist"),
+      galleryImage("banglesBangalore", "Detail", "Gota Woven Gold Bangle — the open adjustable fit"),
     ],
     badge: "New",
   },
@@ -424,20 +522,23 @@ export const products: Product[] = [
     slug: "nazar-charm-bracelet",
     name: "Nazar Charm Bracelet",
     category: "bracelets",
-    price: 34000,
+    price: 549,
     description:
-      "A fine cable bracelet with a single hand-engraved nazar charm, made to grow with you. Add charms as the years go on.",
+      "A fine cable bracelet with a single hand-engraved nazar charm in warm gold plating. Layer it with bangles or wear it alone as your everyday lucky piece.",
     details: [
-      "18k hallmarked yellow gold",
+      "18k gold-plated brass",
       "16cm chain with 2cm extender",
       "One engraved nazar charm included",
-      "Additional charms sold separately",
+      "Lobster clasp closure",
     ],
-    materials: "18k hallmarked yellow gold",
-    image: jewelleryImage("braceletMet27"),
+    materials: "18k gold-plated brass",
+    image: jewelleryImage("modelScarfBangles"),
     gallery: [
-      jewelleryImage("braceletMet27"),
-      jewelleryImage("braceletMet23"),
+      galleryImage("modelScarfBangles", "On model", "Nazar Charm Bracelet — worn with a stack of bangles"),
+      galleryImage("braceletMet27", "Front", "Nazar Charm Bracelet — front view"),
+      galleryImage("bangleWrist", "Alternate view", "Nazar Charm Bracelet — the fine cable chain"),
+      galleryImage("banglesColor", "Detail", "Nazar Charm Bracelet — the engraved nazar charm"),
+      galleryImage("banglesGold", "Styled", "Nazar Charm Bracelet — worn on the wrist"),
     ],
   },
 ];
@@ -458,5 +559,5 @@ export function formatPrice(value: number): string {
   }).format(value);
 }
 
-export const shippingThreshold = 75000;
-export const shippingFee = 250;
+export const shippingThreshold = 999;
+export const shippingFee = 79;

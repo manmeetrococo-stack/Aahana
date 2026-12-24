@@ -29,6 +29,7 @@ const nextConfig: NextConfig = {
   },
   images: {
     unoptimized: process.env.NODE_ENV === 'development',
+    qualities: [75, 80, 90, 95],
     remotePatterns: [
       {
         protocol: 'https',
