@@ -491,7 +491,6 @@ export const products: Product[] = [
       galleryImage("braceletMet23", "Front", "Naya Crystal Tennis Bracelet — front view"),
       galleryImage("braceletMet27", "Alternate view", "Naya Crystal Tennis Bracelet — the crystal line"),
       galleryImage("braceletMughal", "Detail", "Naya Crystal Tennis Bracelet — the secure clasp"),
-      galleryImage("bangleWrist", "Styled", "Naya Crystal Tennis Bracelet — worn on the wrist"),
     ],
     featured: true,
   },

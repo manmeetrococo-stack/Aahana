@@ -313,7 +313,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Kangan_-_the_Ceremonial_bangle.jpg",
   },
   {
-    title: "Bharatanatyam dance perforamance by pratibha kini.jpg",
+    title: "Bharatanatyam dance performance by Pratibha Kini.jpg",
     author: "Bobinson",
     license: "CC BY-SA 4.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",

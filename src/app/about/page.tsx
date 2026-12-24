@@ -189,7 +189,7 @@ export default function AboutPage() {
                   Wipe pieces with the soft cloth included after wearing. For a
                   deeper clean, use lukewarm water with a drop of mild soap and a
                   soft brush, then dry fully before storing. Avoid ultrasonic
-                  cleaners on pearls and opals.
+                  cleaners on faux pearls and kundan stones.
                 </p>
               </AccordionContent>
             </AccordionItem>
