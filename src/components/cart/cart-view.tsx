@@ -268,7 +268,7 @@ export function CartView() {
           <ul className="mt-5 space-y-2.5 border-t border-border pt-5 text-xs text-muted-foreground">
             <li className="flex items-center gap-2">
               <RotateCcw className="size-3.5 text-gold" strokeWidth={1.5} />
-              30-day returns, no questions asked
+              7-day returns, no questions asked
             </li>
             <li className="flex items-center gap-2">
               <LockKeyhole className="size-3.5 text-gold" strokeWidth={1.5} />

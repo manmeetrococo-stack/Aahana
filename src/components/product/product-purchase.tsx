@@ -102,7 +102,7 @@ export function ProductPurchase({ product }: { product: Product }) {
             ))}
           </div>
           <p className="mt-2 text-xs text-muted-foreground">
-            Between sizes? Our atelier can resize to fit —{" "}
+            Not sure of your size? Our studio is happy to help —{" "}
             <Link href="/contact" className="underline underline-offset-2 hover:text-foreground">
               ask us
             </Link>
@@ -173,15 +173,15 @@ export function ProductPurchase({ product }: { product: Product }) {
       <ul className="mt-7 grid gap-3 border-t border-border pt-6 text-sm text-muted-foreground sm:grid-cols-3">
         <li className="flex items-start gap-2">
           <Truck className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
-          <span>Ships in 1–3 days</span>
+          <span>Ships in 24–48 hrs</span>
         </li>
         <li className="flex items-start gap-2">
           <RotateCcw className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
-          <span>30-day returns</span>
+          <span>7-day returns</span>
         </li>
         <li className="flex items-start gap-2">
           <ShieldCheck className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.5} />
-          <span>Lifetime care</span>
+          <span>6-month plating warranty</span>
         </li>
       </ul>
     </div>

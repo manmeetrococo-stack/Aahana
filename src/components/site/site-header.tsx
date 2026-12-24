@@ -84,7 +84,7 @@ export function SiteHeader() {
   return (
     <>
       <div className="bg-ink px-4 py-2 text-center text-[0.68rem] uppercase tracking-[0.22em] text-background/90">
-        Complimentary insured shipping over {formatPrice(shippingThreshold)} · BIS-hallmarked 22k gold
+        Free shipping over {formatPrice(shippingThreshold)} · 6-month plating warranty
       </div>
 
       <header
@@ -138,9 +138,9 @@ export function SiteHeader() {
                   </nav>
                   <div className="border-t border-border px-6 py-5 text-sm text-muted-foreground">
                     <p className="font-display text-lg text-foreground">
-                      Heirlooms, made for today.
+                      Everyday sparkle, made for you.
                     </p>
-                    <p className="mt-1">Fine jewellery, handcrafted in Jaipur.</p>
+                    <p className="mt-1">Artificial jewellery, finished in Jaipur.</p>
                   </div>
                 </div>
               </SheetContent>

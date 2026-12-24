@@ -33,18 +33,18 @@ const assurances = [
   },
   {
     icon: RotateCcw,
-    title: "30-day returns",
-    text: "Wear it, live in it, be sure",
+    title: "7-day returns",
+    text: "Easy, no-fuss exchanges",
   },
   {
     icon: ShieldCheck,
-    title: "Lifetime care",
-    text: "Cleaning, repairs and resetting",
+    title: "6-month warranty",
+    text: "Plating and repair cover",
   },
   {
     icon: Leaf,
-    title: "BIS-hallmarked gold",
-    text: "22k gold, assay certified",
+    title: "Skin-safe, nickel-free",
+    text: "Comfortable for daily wear",
   },
 ];
 
@@ -52,20 +52,20 @@ const promises = [
   {
     number: "01",
     icon: Gem,
-    title: "Materials worth keeping",
-    text: "BIS-hallmarked 22k gold, kundan, polki and freshwater pearls chosen for craft, not marketing.",
+    title: "Looks fine, wears easy",
+    text: "18k gold-plated brass, American diamonds, kundan and faux pearls — skin-safe and nickel-free.",
   },
   {
     number: "02",
     icon: HandHeart,
-    title: "Made by hand, slowly",
-    text: "Every setting is finished at the bench in our Jaipur haveli. Small batches, no shortcuts.",
+    title: "Finished by hand",
+    text: "Every piece is cast, plated and set by hand in our Jaipur studio. Small batches, checked one by one.",
   },
   {
     number: "03",
     icon: Sparkles,
     title: "Care that continues",
-    text: "Free lifetime cleaning and repairs, plus resetting when you want a piece to feel new again.",
+    text: "A six-month plating warranty, easy re-plating and a care card with every order.",
   },
 ];
 
@@ -77,15 +77,16 @@ export default function HomePage() {
           <div className="animate-rise max-w-xl">
             <div className="flex items-center gap-3">
               <span className="h-px w-10 bg-gold" />
-              <p className="eyebrow">Fine jewellery · Jaipur atelier</p>
+              <p className="eyebrow">Artificial jewellery · Jaipur studio</p>
             </div>
             <h1 className="mt-6 font-display text-[2.7rem] font-light leading-[0.98] tracking-tight text-foreground sm:text-6xl lg:text-[4.4rem]">
-              Jewellery that
-              <span className="italic text-gold"> outlives</span> the moment.
+              Gold-tone jewellery that
+              <span className="italic text-gold"> outlives</span> the trend.
             </h1>
             <p className="mt-6 max-w-md text-base leading-relaxed text-muted-foreground sm:text-[1.05rem]">
-              Kundan, polki and hand-set diamonds in BIS-hallmarked gold.
-              Made to be worn every day, then passed to the next generation.
+              Kundan, American diamonds and hand-set crystals in gold-plated
+              brass. Made to be worn every day, then layered for the next
+              celebration.
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -107,15 +108,15 @@ export default function HomePage() {
             <ul className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.68rem] uppercase tracking-[0.16em] text-muted-foreground">
               <li className="flex items-center gap-2">
                 <span className="size-1 rounded-full bg-gold" />
-                BIS-hallmarked 22k gold
+                18k gold plating
               </li>
               <li className="flex items-center gap-2">
                 <span className="size-1 rounded-full bg-gold" />
-                Handcrafted in Jaipur
+                Nickel-free & skin-safe
               </li>
               <li className="flex items-center gap-2">
                 <span className="size-1 rounded-full bg-gold" />
-                Lifetime care
+                6-month warranty
               </li>
             </ul>
           </div>
@@ -157,7 +158,7 @@ export default function HomePage() {
             </div>
 
             <p className="mt-9 hidden justify-end pr-1 text-[0.6rem] uppercase tracking-[0.28em] text-muted-foreground sm:flex">
-              Atelier no. 01 — Jaipur
+              Studio no. 01 — Jaipur
             </p>
           </div>
         </div>
@@ -186,7 +187,7 @@ export default function HomePage() {
           <div className="max-w-lg">
             <p className="eyebrow">Shop by category</p>
             <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
-              Find your everyday heirloom
+              Find your everyday sparkle
             </h2>
           </div>
           <Link
@@ -264,16 +265,16 @@ export default function HomePage() {
             <div className="relative aspect-[4/5] overflow-hidden rounded-md bg-sand sm:aspect-[5/4] lg:aspect-[4/5]">
               <Image
                 src={jewelleryImage("meenakari")}
-                alt="Hand-painted meenakari enamel work at the Jaipur atelier"
+                alt="Hand-painted meenakari enamel work at the Jaipur studio"
                 fill
                 sizes="(max-width: 1024px) 100vw, 48vw"
                 className="object-cover"
               />
             </div>
             <div className="absolute -bottom-6 -right-2 hidden w-44 rounded-md border border-border bg-background p-5 text-center shadow-[0_24px_60px_-40px_rgba(40,30,20,0.7)] sm:block lg:-right-6 lg:w-52">
-              <p className="font-display text-4xl font-light text-gold">22k</p>
+              <p className="font-display text-4xl font-light text-gold">18k</p>
               <p className="mt-1 text-[0.62rem] uppercase tracking-[0.18em] text-muted-foreground">
-                BIS-hallmarked, responsibly sourced
+                Gold plating · nickel-free
               </p>
             </div>
           </div>
@@ -281,11 +282,12 @@ export default function HomePage() {
           <div className="max-w-xl">
             <p className="eyebrow">Inside the haveli</p>
             <h2 className="mt-3 font-display text-4xl font-light leading-tight sm:text-5xl">
-              Made slowly, by hand, in Jaipur
+              Designed and finished by hand in Jaipur
             </h2>
             <p className="mt-5 text-[0.95rem] leading-relaxed text-muted-foreground">
-              Aahana began in a Jaipur haveli with a simple idea: fine jewellery
-              should be worn, not locked away. We make pieces for weddings,
+              Aahana began in a Jaipur studio with a simple idea: good jewellery
+              should be affordable enough to wear every day and special enough
+              to keep for the celebrations. We make pieces for weddings,
               festivals and every ordinary day in between.
             </p>
 
@@ -342,8 +344,9 @@ export default function HomePage() {
                   A little gold goes a long way.
                 </h2>
                 <p className="mt-4 text-sm leading-relaxed text-background/80">
-                  Kundan, polki and quiet gold for the season of celebration —
-                  pieces that work from morning puja to the last dance of the night.
+                  Kundan, American diamonds and warm gold tones for the season
+                  of celebration — pieces that work from morning puja to the last
+                  dance of the night.
                 </p>
                 <Link
                   href="/shop"
@@ -368,7 +371,7 @@ export default function HomePage() {
               First look, before anyone else.
             </h2>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-background/70">
-              New pieces, atelier notes and private festive previews.
+              New pieces, styling notes and festive previews.
               One letter a month, no noise.
             </p>
           </div>

@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Images } from "lucide-react";
 
 import { formatPrice, type Product } from "@/lib/products";
 import { cn } from "@/lib/utils";
@@ -29,6 +29,15 @@ export function ProductCard({
           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
         />
+        {product.gallery[1] && (
+          <Image
+            src={product.gallery[1].src}
+            alt={product.gallery[1].alt}
+            fill
+            sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+            className="object-cover opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+          />
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/25 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
         {product.badge && (
@@ -40,6 +49,13 @@ export function ProductCard({
         {product.compareAt && (
           <span className="absolute right-3 top-3 rounded-sm bg-gold px-2.5 py-1 text-[0.6rem] font-semibold uppercase tracking-[0.18em] text-white">
             Save {formatPrice(product.compareAt - product.price)}
+          </span>
+        )}
+
+        {product.gallery.length > 1 && (
+          <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-background/90 px-2.5 py-1 text-[0.58rem] font-medium uppercase tracking-[0.12em] text-foreground shadow-sm backdrop-blur">
+            <Images className="size-3" strokeWidth={1.6} />
+            {product.gallery.length}
           </span>
         )}
 
